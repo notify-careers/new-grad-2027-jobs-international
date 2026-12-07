@@ -4,27 +4,27 @@
 
 New grad 2027 jobs outside the US (Canada, UK, Europe, Asia): software engineering, data, business and engineering graduate roles.
 
-**728 open roles outside the US.** Last updated: 2026-11-30. Every Apply link goes to the employer's own posting. Most roles: United Kingdom (209), Canada (79), Ireland (45), Australia (39), Malaysia (35), Singapore (30).
+**679 open roles outside the US.** Last updated: 2026-12-07. Every Apply link goes to the employer's own posting. Most roles: United Kingdom (191), Canada (64), Ireland (41), Australia (40), Malaysia (39), Singapore (26).
 
-<!-- rows: 728 -->
-<!-- digest: 30d336cbbd76befb -->
+<!-- rows: 679 -->
+<!-- digest: 35a5526b04d6f5f4 -->
 <!-- expires:  -->
 
-## Browse 728 roles by category
+## Browse 679 roles by category
 
-- [Software Engineering](#software-engineering) (123)
-- [AI, ML & Data Science](#ai-ml--data-science) (75)
-- [Cybersecurity & IT](#cybersecurity--it) (51)
-- [Product Management & UX Design](#product-management--ux-design) (27)
-- [Finance & Accounting](#finance--accounting) (72)
+- [Software Engineering](#software-engineering) (108)
+- [AI, ML & Data Science](#ai-ml--data-science) (64)
+- [Cybersecurity & IT](#cybersecurity--it) (52)
+- [Product Management & UX Design](#product-management--ux-design) (24)
+- [Finance & Accounting](#finance--accounting) (67)
 - [Quant & Trading](#quant--trading) (2)
-- [Business, Strategy & Consulting](#business-strategy--consulting) (115)
-- [Sales & Marketing](#sales--marketing) (75)
-- [Operations & Customer Success](#operations--customer-success) (103)
-- [HR & Legal](#hr--legal) (28)
-- [Mechanical & Aerospace Engineering](#mechanical--aerospace-engineering) (48)
+- [Business, Strategy & Consulting](#business-strategy--consulting) (111)
+- [Sales & Marketing](#sales--marketing) (60)
+- [Operations & Customer Success](#operations--customer-success) (109)
+- [HR & Legal](#hr--legal) (26)
+- [Mechanical & Aerospace Engineering](#mechanical--aerospace-engineering) (46)
 - [Electrical & Hardware Engineering](#electrical--hardware-engineering) (8)
-- [Civil Engineering & Architecture](#civil-engineering--architecture) (1)
+- [Civil Engineering & Architecture](#civil-engineering--architecture) (2)
 
 Newest roles first. Date Posted = when the employer posted the role.
 
@@ -32,6 +32,12 @@ Newest roles first. Date Posted = when the employer posted the role.
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
+| **Ericsson** | Graduate Integration Engineer | Riyadh, Saudi Arabia | [Apply](https://jobs.ericsson.com/careers/job/563121777346995) | Dec 7 |
+| **Susquehanna International Group** | Graduate Trading System Engineer: 2028 | Sydney, Australia | [Apply](https://careers-sig.icims.com/jobs/15479/job) | Dec 6 |
+| **Ericsson** | Integration Engineer Graduate - KSA CSS GEN E Graduate Program | Riyadh, Saudi Arabia | [Apply](https://jobs.ericsson.com/careers/job/563121777710819) | Dec 3 |
+| **Arista Networks** | Software Engineer Graduate 2026/2027 | Dublin, Ireland | [Apply](https://jobs.smartrecruiters.com/AristaNetworks/744000164814840) | Dec 2 |
+| **Capital One** | Associate, Software Engineer, New Grad Card Expansion | Toronto, Canada (remote) | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R1006041) | Dec 2 |
+| **RTX** | Graduate Software Engineer | Malvern Hills, United Kingdom | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/Malvern-Worcestershire/Graduate-Software-Engineer_01889729) | Dec 2 |
 | **Hewlett Packard Enterprise** | R&D Engineering Graduate (System Verification) | Singapore, Singapore | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Singapore-Central-Singapore-Singapore/R-D-Engineering-Graduate--System-Verification-_1213617-1) | Nov 29 |
 | **Intel** | Graduate Talent (Firmware Development) | Penang, Malaysia | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Graduate-Talent--Firmware-Development-_JR0288970) | Nov 29 |
 | **AVEVA** | Cloud Operations & Infrastructure Graduate - UK | Cambridge, United Kingdom | [Apply](https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Cambridge-United-Kingdom/Cloud-Operations---Infrastructure-Graduate---UK_R015077) | Nov 27 |
@@ -43,19 +49,15 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Ciena** | Embedded Software Engineer - New Grad | Ottawa, Canada | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175) | Nov 24 |
 | **NXP Semiconductors** | 2027 Campus - Field Application Engineer - MPU & AI | Shanghai, China | [Apply](https://nxp.myworkdayjobs.com/careers/job/Shanghai-Zhangjiang/XMLNAME-2027-Campus---Field-Application-Engineer---MPU---AI_R-10067980) | Nov 23 |
 | **ASM International** | Engineer I, Software Engineering(New Graduates) | Hwaseong-si, South Korea | [Apply](https://www.asm.com/open-vacancies/?gh_jid=5019681101) | Nov 20 |
-| **Ciena** | Embedded Software Developer - New Grad | Ottawa, Canada | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147) | Nov 20 |
 | **Apple** | Graduate Systems Software Engineer – File Provider Sync (CoreOS) | Paris, France | [Apply](https://jobs.apple.com/en-us/details/200695891-2911) | Nov 19 |
+| **Ciena** | Embedded Software Developer - New Grad | Ottawa, Canada | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147) | Nov 19 |
 | **Intropic** | Graduate Quantitative Developer | Hong Kong, China | [Apply](https://jobs.lever.co/intropic/4a3e66e5-da8c-4247-a596-f6b36167907c) | Nov 19 |
 | **Revolut** | Graduate Programme 2027: Software Engineer (Android) | <details><summary>7 locations</summary>Lesser Poland Voivodeship, Poland<br>Lisbon, Portugal<br>Porto, Portugal<br>Madrid, Spain<br>Dubai, United Arab Emirates<br>Barcelona, Spain<br>Greater London, United Kingdom</details> | [Apply](https://www.revolut.com/en-US/careers/position/graduate-programme-2027-software-engineer-android-dc268c11-5ef2-4398-8fe7-6e89dc8aebee/) | Nov 19 |
-| **Capital One** | Associate, Software Engineer, New Grad Card Expansion | Toronto, Canada (remote) | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R1006039) | Nov 18 |
-| **Renesas Electronics** | Graduate Field Applications Engineer (FAE) | Singapore, Singapore | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000162310796) | Nov 18 |
 | **AVEVA** | Software Developer Graduate (Core AI) - UK | Cambridge, United Kingdom | [Apply](https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Graduate--Core-AI----UK_R015079) | Nov 17 |
 | ↳ | Software Developer Graduate - UK | Cambridge, United Kingdom | [Apply](https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Graduate---UK_R015080-1) | Nov 17 |
 | ↳ | Cloud Operations & Infrastructure Graduate - Derry | Derry/Londonderry, United Kingdom | [Apply](https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/DerryLondonDerry-United-Kingdom/Cloud-Operations---Infrastructure-Graduate---Derry_R015076) | Nov 17 |
 | **Accenture** | Technology Graduate Programme - French Speaker | Coimbra, Portugal | [Apply](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/coimbra-ipn/technology-graduate-programme---french-speaker_r00341607) | Nov 16 |
 | **Ciena** | Interconnect Systems Engineer - New Grad | Ottawa, Canada | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Interconnect-Systems-Engineer---New-Grad_R031831) | Nov 16 |
-| **Dell Technologies** | Graduate, Automation Engineer Cork | Munster, Ireland | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/D12091) | Nov 16 |
-| **Instil Software Ltd** | Graduate Agentic Software Engineer - 2027 | Belfast, United Kingdom | [Apply](https://jobs.ashbyhq.com/instil/5d2b8cc5-1276-4993-a407-ed502cd79fc8) | Nov 16 |
 | **Ericsson** | New Grads - Packet Core Developer | Seoul, South Korea | [Apply](https://jobs.ericsson.com/careers/job/563121777600978) | Nov 15 |
 | **LSEG** | Graduate Associate (Software Engineer) | Colombo, Sri Lanka | [Apply](https://lseg.wd3.myworkdayjobs.com/graduate_careers/job/colombo-sri-lanka/graduate-associate--software-engineer-_r0125223) | Nov 15 |
 | ↳ | Graduate Associate (DevOps) | Colombo, Sri Lanka | [Apply](https://lseg.wd3.myworkdayjobs.com/graduate_careers/job/colombo-sri-lanka/graduate-associate--devops-_r0125221) | Nov 15 |
@@ -76,26 +78,23 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Databricks** | Software Engineer - New Grad (2027 Start) - London | Greater London, United Kingdom | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002) | Nov 2 |
 | **Harmonic** | Network Design and Integration Engineer (Graduate Welcome) | Remote, Japan | [Apply](https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260084) | Nov 2 |
 | **NVIDIA** | ASIC Physical Design Engineer - New College Graduate | Hsinchu, Taiwan | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/taiwan-hsinchu/asic-physical-design-engineer---new-college-graduate_jr2028466) | Nov 2 |
-| **Ocado Group** | Software Engineering Graduate 2027 | Welwyn Hatfield, United Kingdom (remote) | [Apply](https://careers.ocadogroup.com/jobs/details?gh_jid=5018802101&gh_jid=5018802101) | Nov 2 |
 | **Rockwell Automation** | Firmware Engineer (Communication Protocol) – Fresh Graduate | Singapore, Singapore | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation/job/singapore-singapore/firmware-engineer--communication-protocol----fresh-graduate_r26-8188) | Nov 2 |
-| ↳ | Firmware Engineer – Fresh Graduate | Singapore, Singapore | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation/job/singapore-singapore/firmware-engineer---fresh-graduate_r26-8040) | Nov 2 |
-| **Schneider Electric** | Energy Tech Accelerator Graduate Program - Shanghai | Shanghai, China | [Apply](https://zhcareers-se.icims.com/jobs/139381/job) | Nov 1 |
+| ↳ | Firmware Engineer – Fresh Graduate | Singapore, Singapore | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation/job/singapore-singapore/firmware-engineer---fresh-graduate_r26-8040) | Nov 1 |
 | **ByteDance** | Site Reliability Engineer - Graduate (CIS) - 2027 Start | Singapore, Singapore | [Apply](https://joinbytedance.com/search/7702367768612587829) | Oct 30 |
 | **Ciena** | Photonic Card Software Developer - New Grad | Ottawa, Canada | [Apply](https://ciena.wd5.myworkdayjobs.com/careers/job/ottawa/experienced-photonic-card-software-developer_r031379) | Oct 30 |
 | ↳ | Routing/IP Software Engineer - New Grad | Ottawa, Canada | [Apply](https://ciena.wd5.myworkdayjobs.com/careers/job/ottawa/routing-ip-software-engineer----new-grad_r032006) | Oct 28 |
+| **Stripe** | Software Engineer, New Grad | Bengaluru, India · Toronto, Canada · Greater London, United Kingdom | [Apply](https://stripe.com/jobs/search?gh_jid=8130876) | Oct 28 |
 | **Leonardo** | Graduate FPGA/Firmware Engineer | City of Edinburgh · Newcastle upon Tyne, United Kingdom | [Apply](https://leonardocompany.wd3.myworkdayjobs.com/leonardocareersite/job/gb---edinburgh/graduate-fpga-firmware-engineer_r0034561) | Oct 26 |
 | **LexisNexis Risk Solutions** | Tech Accelerate Graduate Program - Software Engineer | Greater London, United Kingdom | [Apply](https://relx.wd3.myworkdayjobs.com/risksolutions/job/london-wall/tech-accelerate-graduate-program---software-engineer_r119818) | Oct 26 |
 | **RELX** | Tech Accelerate Graduate Program - Software Engineer | Greater London, United Kingdom | [Apply](https://relx.wd3.myworkdayjobs.com/relx/job/london-wall/tech-accelerate-graduate-program---software-engineer_r119818-1) | Oct 26 |
-| **Teledyne** | Graduate Electronic Engineer | St Asaph, United Kingdom | [Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/uk---st-asaph/graduate-electronic-engineer_req36110) | Oct 26 |
+| **Teledyne** | Graduate Electronic Engineer | St Asaph, United Kingdom | [Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/uk---st-asaph/graduate-electronic-engineer_req36110) | Oct 25 |
 | **NVIDIA** | Power Analysis and Optimization Engineer - New College Graduate 2027 | Shanghai, China | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/china-shanghai/power-analysis-and-optimization-engineer----new-college-graduate-2027_jr2026861) | Oct 23 |
-| **Stripe** | Software Engineer, New Grad | Toronto, Canada · Greater London, United Kingdom | [Apply](https://stripe.com/jobs/search?gh_jid=8202299) | Oct 22 |
 | **TD** | 2027 Technology Graduate Programme | Belfast · Greater London, United Kingdom | [Apply](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/belfast-united-kingdom/xmlname-2027-technology-graduate-programme_r_1518242) | Oct 22 |
 | **Viavi Solutions** | Early Careers Graduate Rotational Program - R&D Software Development Engineer \[Java (Spring, J2EE)\] | Saint-Étienne, France | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/st-etienne-fra/early-careers-graduate-rotational-program---r-d-software-development-engineer--java--spring--j2ee--_260004982-1) | Oct 22 |
 | **MBDA** | Software Engineer - Graduate Programme 2027 | Bristol, United Kingdom | [Apply](https://mbda.wd3.myworkdayjobs.com/mbda-uk/job/bristol/software-engineer---graduate-programme-2027_r37737) | Oct 21 |
 | **Bank of Montreal (BMO)** | Specialist II-IC Infrastructure Engineering (New or Recent Graduate) | Barrie, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/external/job/barrie-on-can/specialist-ii-ic-infrastructure-engineering--new-or-recent-graduate-_r260028509-1) | Oct 20 |
 | **ByteDance** | Fullstack Software Engineer Graduate (Global Payment) - 2027 Start - Graduate (Global Payment) - 2027 Start | Singapore, Singapore | [Apply](https://joinbytedance.com/search/7698730849299564805) | Oct 20 |
 | **DXC Technology** | Graduate Academy – Full Stack & AI Assisted Development | Bari, Italy | [Apply](https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/ita---ba---bari/graduate-academy---full-stack---ai-assisted-development_51592179) | Oct 20 |
-| **WTW** | 2027 ICT Technology Software Engineering Graduate – Reigate/Cambridge | Reigate and Banstead, United Kingdom | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202606689) | Oct 20 |
 | **All Options** | Graduate Quantitative Trader | Amsterdam, Netherlands | [Apply](https://alloptions.bamboohr.com/careers/98) | Oct 19 |
 | **Palantir** | Software Engineer, New Grad - Query Engines | Greater London, United Kingdom | [Apply](https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa) | Oct 19 |
 | **Leonardo** | Graduate Software Engineer | Newcastle upon Tyne · City of Edinburgh, United Kingdom | [Apply](https://leonardocompany.wd3.myworkdayjobs.com/leonardocareersite/job/gb---newcastle/graduate-software-engineer_r0033863) | Oct 18 |
@@ -111,14 +110,12 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **LSEG** | Engineering/ Technology Graduate Associate | Bangkok, Thailand | [Apply](https://lseg.wd3.myworkdayjobs.com/graduate_careers/job/tha-bangkok-one-bangkok/engineering--technology-graduate-associate_r0123960) | Oct 7 |
 | **Capital One** | Associate, Software Engineer, New Grad | Toronto, Canada (remote) | [Apply](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/toronto-on/associate--software-engineer--new-grad_r1003046) | Oct 6 |
 | **Motorola Solutions** | Software Engineer (Fresh Graduate) | Penang, Malaysia | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/penang-malaysia/software-engineer--fresh-graduate-_r69389-1) | Oct 6 |
-| **Valeo** | Graduate In Training Program (GIT), Model Based Development | Cairo, Egypt | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/cairo/graduate-in-training-program--git---model-based-development_req2026082024) | Oct 5 |
 | **Thales** | 2027 Software Engineering Graduate | <details><summary>5 locations, United Kingdom</summary>Stockport<br>Glasgow<br>Belfast<br>Templecombe<br>Crawley</details> | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/cheadle/xmlname-2027-software-engineering-graduate_r0337871) | Oct 4 |
 | **Clara** | AI-Native Engineer, New Grad (Hybrid) | Monterrey, Mexico | [Apply](https://job-boards.greenhouse.io/clara/jobs/5256302007) | Oct 2 |
-| **Fellow** | Software Engineer - New Grad (2026-2027) | Ottawa, Canada (remote) | [Apply](https://jobs.ashbyhq.com/fellowai/f932dda0-8ad0-45d6-a327-d2143b7d82aa) | Oct 2 |
+| **Fellow.ai** | Software Engineer - New Grad (2026-2027) | Ottawa, Canada (remote) | [Apply](https://jobs.ashbyhq.com/fellowai/f932dda0-8ad0-45d6-a327-d2143b7d82aa) | Oct 2 |
 | **LexisNexis Risk Solutions** | Tech Accelerate Graduate Program - Software Engineer (Sydney) | Australia | [Apply](https://relx.wd3.myworkdayjobs.com/risksolutions/job/australia---sydney/tech-accelerate-graduate-program---software-engineer--sydney-_r116747) | Oct 2 |
 | **RELX** | Tech Accelerate Graduate Program - Software Engineer (Sydney) | Australia | [Apply](https://relx.wd3.myworkdayjobs.com/relx/job/australia---sydney/tech-accelerate-graduate-program---software-engineer--sydney-_r116747-1) | Oct 2 |
 | **Tower Research Capital** | Software Engineer, C++ - Graduate Opportunity | Singapore, Singapore | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8245433) | Oct 1 |
-| **Arista Networks** | Software Engineer Graduate 2026/2027 | Dublin, Ireland | [Apply](https://jobs.smartrecruiters.com/AristaNetworks/744000152521250) | Sep 29 |
 | **Intact** | New Grad Tech Development Program – Software Development & Cloud Stream | Toronto · Mount Royal, Canada | [Apply](https://intactfc.wd3.myworkdayjobs.com/intactfc/job/toronto-ontario-can/new-grad-tech-development-program---software-development---cloud-stream_r155934) | Sep 28 |
 | **Bosch** | \[EJV\] 3 Embedded Software Developer (Open for Fresh graduate) | Ho Chi Minh City, Vietnam | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000151592479) | Sep 24 |
 | **Axon** | Graduate Site Reliability Engineer (Australia) | Sydney · Melbourne, Australia | [Apply](https://job-boards.greenhouse.io/axon/jobs/8001665003) | Sep 21 |
@@ -137,34 +134,23 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Accenture** | Graduate Analyst - Talent Advancement Program | Special Capital Region of Jakarta, Indonesia | [Apply](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/jakarta/graduate-analyst---talent-advancement-program_r00336202) | Sep 11 |
 | **Motorola Solutions** | Software Engineer Fresh Graduate | Penang, Malaysia | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/penang-malaysia/software-engineer-fresh-graduate_r68789) | Sep 11 |
 | **Barclays** | 2027 Technology Developer Graduate Programme Glasgow | Glasgow, United Kingdom | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/glasgow-campus/xmlname-2027-technology-developer-graduate-programme-glasgow_jr-0000129313) | Sep 9 |
-| ↳ | 2027 Technology Developer Graduate Programme Knutsford | Knutsford, United Kingdom | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/knutsford-radbroke-hall/xmlname-2027-technology-developer-graduate-programme-knutsford_jr-0000129319) | Sep 9 |
-| ↳ | 2027 Technology Developer Graduate Programme Northampton | England, United Kingdom | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/northampton-barclays-campus-pavilion-drive/xmlname-2027-technology-developer-graduate-programme-northampton_jr-0000129374) | Sep 9 |
 | **Julius Baer** | University Graduate – IT Digital Transformation/ Software Engineer 100% (f/m/d) | Madrid, Spain | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/madrid/university-graduate---it-digital-transformation--software-engineer-100---f-m-d-_r-19722-3) | Sep 9 |
 | ↳ | University Graduate – Quality Assurance & Automation 100% (f/m/d) | Singapore, Singapore | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/singapore/university-graduate---quality-assurance---automation-100---f-m-d-_r-19724-2) | Sep 9 |
 | **NatWest Group** | Digi X Tech Grad Hiring\_Anna University | Bengaluru, India | [Apply](https://rbs.wd3.myworkdayjobs.com/rbs/job/bengaluru/digi-x-tech-grad-hiring-anna-university_r-00284584) | Sep 9 |
 | **Ericsson** | New Grads 2028 - R&D Radio SW Development Engineer | Yokohama, Japan | [Apply](https://jobs.ericsson.com/careers/job/563121777201153) | Sep 8 |
-| **Monolithic Power Systems** | Software Engineer - New Grad | Barcelona, Spain | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/mps_careers/job/barcelona-spain/software-engineer---new-grad_r-1952) | Sep 8 |
-| **Valeo** | Job Posting Title Graduate In Training Program (GIT), Embedded Software | Cairo, Egypt | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/cairo/job-posting-title-graduate-in-training-program--git----embedded-software_req2026080868) | Sep 7 |
-| **Analog Devices** | FY27 Software Engineering Graduate Opportunities | Cork · Dublin · Limerick, Ireland | [Apply](https://analogdevices.wd1.myworkdayjobs.com/external/job/ireland-limerick/fy27-software-engineering-graduate-opportunities_r265823) | Sep 6 |
-| **Susquehanna International Group** | Site Reliability Engineer Graduate: 2027 | Dublin, Ireland | [Apply](https://careers-sig.icims.com/jobs/11429/job) | Sep 6 |
-| **Ericsson** | 2027 New Graduates - RAN System Validation | Dongcheng District, China | [Apply](https://jobs.ericsson.com/careers/job/563121777144259) | Sep 3 |
-| **KION Group** | Graduate Software Project Engineer - C / Scripting Languages | Melbourne, Australia | [Apply](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/tarneit-vic-australia/graduate-software-project-engineer---c---scripting-languages_jr-0095881-2) | Sep 3 |
-| **Blackberry** | QNX Open Source Software Developer (New Graduate/Graduate) | Ottawa, Canada | [Apply](https://bb.wd3.myworkdayjobs.com/qnx/job/ottawa-ontario/qnx-open-source-software-developer--new-graduate-graduate-_20260289) | Sep 2 |
-| **Ericsson** | 2027 New Graduates - Embedded SW Developer - Transport | Dongcheng District, China | [Apply](https://jobs.ericsson.com/careers/job/563121777144276) | Sep 2 |
-| ↳ | 2027 New Graduates - RAN Integration Engineer | Guangzhou City · Chongqing, China | [Apply](https://jobs.ericsson.com/careers/job/563121777144225) | Sep 2 |
-| ↳ | 2027 New Graduates - RAN Software Developer | Dongcheng District, China | [Apply](https://jobs.ericsson.com/careers/job/563121777144238) | Sep 2 |
 | **Old Mission** | Quantitative Trader – 2027 Graduate Program (August Start) | Greater London, United Kingdom | [Apply](https://jobs.ashbyhq.com/old-mission-capital/cec17eab-6e17-4248-aa35-3824392c056d) | Jul 13 |
-| **Dematic** | Campus visit Dematic - Placement student | Stockport · Westhill, United Kingdom | [Apply](https://kiongroup.wd3.myworkdayjobs.com/kion_scs/job/stockport-united-kingdom/campus-visit-dematic---placement-student_jr-0082859) | Oct 15, 2025 |
+| **Arondite** | Deployed Software Engineer (New Grad) | Greater London, United Kingdom (remote) | [Apply](https://apply.workable.com/arondite/j/5C5C551ADA/) | May 18 |
 
 ## AI, ML & Data Science
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
-| **Visa** | Data Science Graduate | Frankfurt, Germany · Tel-Aviv, Israel · Stockholm, Sweden | [Apply](https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/DE---Frankfurt-Germany/Data-Science-Graduate_REF086056W) | Nov 30 |
+| **AstraZeneca** | Research and Development (R&D) Graduate programme – Data Sciences & AI Graduate | Gothenburg, Sweden | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Sweden---Gothenburg/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI-Graduate_R-265447) | Dec 6 |
+| **Visa** | Data Science Graduate | <details><summary>4 locations</summary>Milan, Italy<br>Frankfurt, Germany<br>Tel-Aviv, Israel<br>Stockholm, Sweden</details> | [Apply](https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/IT---Milan-Italy/Data-Science-Graduate_REF086089W) | Dec 4 |
+| ↳ | Data Analytics Graduate | Warsaw, Poland | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Data-Analytics-Graduate_REF091210W-1) | Dec 2 |
 | **Intel** | Graduate Talent (AI Software Development Engineer) | Penang, Malaysia | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Graduate-Talent--AI-Software-Development-Engineer-_JR0289604) | Nov 25 |
 | **Johnson Controls** | Graduate Engineer Trainee - Data/AI | Pune, India | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Graduate-Engineer-Trainee---Data-AI_WD30286087) | Nov 24 |
 | **Zurich Insurance** | Data Scientist - Zurich Graduate | Lisbon, Portugal | [Apply](https://www.careers.zurich.com/job/Lisboa-Data-Scientist-Zurich-Graduate/1378289057/) | Nov 23 |
-| **Keplar** | Software Engineer, Recent Grad | Toronto, Canada (remote) | [Apply](https://jobs.ashbyhq.com/keplar/9da9bb8e-d7f1-4247-b6da-8392ebc852bd) | Nov 20 |
 | **Lendable** | Operations Investigations Graduate | Greater London, United Kingdom | [Apply](https://jobs.ashbyhq.com/Zable/ae4ae324-4ebf-4594-9db4-0bad556ae95e) | Nov 20 |
 | **Sanofi** | 2027 Digital Graduate Program, Product Analyst | Toronto, Canada | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Toronto-ON/XMLNAME-2027-Digital-Graduate-Program--Product-Analyst-_R2879279-1) | Nov 20 |
 | ↳ | 2027 Digital Graduate Program, Product Analyst, Data and AI Engineer | Toronto, Canada | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Toronto-ON/XMLNAME-2027-Digital-Graduate-Program--Product-Analyst--Data-and-AI-Engineer_R2876172-1) | Nov 20 |
@@ -173,8 +159,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | Technology Data Graduate (London) | Greater London, United Kingdom | [Apply](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Technology-Data-Graduate--London-_R20950) | Nov 19 |
 | **Revolut** | Graduate Programme 2027: Applied AI Engineer | <details><summary>7 locations</summary>Lesser Poland Voivodeship, Poland<br>Lisbon, Portugal<br>Porto, Portugal<br>Madrid, Spain<br>Dubai, United Arab Emirates<br>Barcelona, Spain<br>Greater London, United Kingdom</details> | [Apply](https://www.revolut.com/en-US/careers/position/graduate-programme-2027-applied-ai-engineer-d149dd16-43e9-4372-a4f7-e706d7840797/) | Nov 19 |
 | **Blenheim Chalcot** | BC Graduate - Fospha | Greater London, United Kingdom | [Apply](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8385233) | Nov 13 |
-| **Dell Technologies** | Graduate Presales Academy – Inside Solution Architect | City of London, United Kingdom | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/D12141) | Nov 12 |
-| ↳ | Graduate AI Developer | Dublin, Ireland | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/D12110) | Nov 12 |
 | **TikTok** | AI Model Reinforcement Graduate (Platform Responsibility) - 2027 Start | Bangkok, Thailand · Kuala Lumpur, Malaysia · Thủ Đức, Vietnam | [Apply](https://lifeattiktok.com/search/7707502820158523653) | Nov 12 |
 | **IQVIA Inc** | Fresh Graduate Data Analyst (Python/SQL) - French Native Speaker (Spain Remote) | Madrid, Spain | [Apply](https://iqvia.wd1.myworkdayjobs.com/iqvia/job/madrid-spain/fresh-graduate-data-analyst--python-sql----french-native-speaker--spain-remote-_r1568966) | Nov 10 |
 | **TikTok** | AI Data Operation Graduate (TikTok LIVE) - 2027 Start | Greater London, United Kingdom | [Apply](https://lifeattiktok.com/search/7706554030788806965) | Nov 10 |
@@ -183,7 +167,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Accenture** | Data & AI Graduate Programme '27 | Lisbon, Portugal | [Apply](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/lisbon/data---ai-graduate-programme--27_r00369211) | Nov 6 |
 | **ByteDance** | Algorithm Engineer - Graduate (Global Payment) - 2027 Start | Singapore, Singapore | [Apply](https://joinbytedance.com/search/7704602874905151749) | Nov 5 |
 | ↳ | Machine Learning - Graduate (Global Payment) - 2027 Start | Singapore, Singapore | [Apply](https://joinbytedance.com/search/7701691506021910837) | Oct 28 |
-| **Visa** | Portfolio Optimization Graduate | Frankfurt, Germany | [Apply](https://visa.wd5.myworkdayjobs.com/visa_early_careers/job/de---frankfurt-germany/portfolio-optimization-graduate_ref089911w) | Oct 27 |
+| **Visa** | Portfolio Optimization Graduate | Frankfurt, Germany | [Apply](https://visa.wd5.myworkdayjobs.com/visa_early_careers/job/de---frankfurt-germany/portfolio-optimization-graduate_ref089911w) | Oct 26 |
 | **Hewlett Packard Enterprise** | Data Solutions Sales Graduate | England, United Kingdom | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/winnersh-berkshire-united-kingdom/data-solutions-sales-graduate_1216752) | Oct 22 |
 | **MBDA** | Weapon Systems Algorithms Engineer - Graduate Programme 2027 | Bristol · Stevenage, United Kingdom | [Apply](https://mbda.wd3.myworkdayjobs.com/mbda-uk/job/bristol/weapon-systems-algorithms-engineer---graduate-programme-2027_r37707) | Oct 21 |
 | ↳ | Computer Vision and Artificial Intelligence Engineer - Graduate Programme 2027 | Bristol, United Kingdom | [Apply](https://mbda.wd3.myworkdayjobs.com/mbda-uk/job/bristol/computer-vision-and-artificial-intelligence-engineer---graduate-programme-2027_r37479) | Oct 20 |
@@ -218,44 +202,39 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | Graduate Trainee - Data Science | Greater London · City of Edinburgh, United Kingdom | [Apply](https://rbs.wd3.myworkdayjobs.com/rbs/job/london/graduate-trainee---data-science_r-00285726) | Sep 27 |
 | **Winton** | Quantitative Developer/Researcher, Graduate | Greater London, United Kingdom | [Apply](https://job-boards.eu.greenhouse.io/winton/jobs/4986765101) | Sep 25 |
 | **Accenture** | Graduate & Junior AI & Data Professionals | Stockholm, Sweden | [Apply](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/stockholm/graduate---junior-ai---data-professionals_r00358899) | Sep 24 |
-| **WTW** | 2027 Data Scientist Graduate Programme - Insurance Consulting - London/Reigate | Reigate and Banstead · City of London, United Kingdom | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605389) | Sep 18 |
 | **Blenheim Chalcot** | Graduate Data Engineer | Greater London, United Kingdom | [Apply](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8207802) | Sep 16 |
-| **Valeo** | Graduate In Training Program (GIT), AI Engineer | Cairo, Egypt | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/cairo/graduate-in-training-program--git---ai-engineer_req2026081151) | Sep 15 |
-| **THG Ingenuity** | Graduate / Junior Data Scientist | Manchester, United Kingdom | [Apply](https://job-boards.eu.greenhouse.io/thgingenuity/jobs/4975587101) | Sep 14 |
 | **Capital One** | Associate, Data Scientist - New Grad, 2027 Start | Toronto, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/toronto-on/associate--data-scientist---new-grad--2027-start_r999616-1) | Sep 11 |
 | **Julius Baer** | University Graduate – Data Engineer 100% (f/m/d) | Luxembourg | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/luxembourg/university-graduate---data-engineer-100---f-m-d-_r-19753-1) | Sep 11 |
 | **Agoda** | Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based) | Bangkok, Thailand | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8194692) | Sep 10 |
 | **ByteDance** | Solution Architect Graduate (Enterprise Partnership And Solution-BytePlus) - 2027 Start | Dubai, United Arab Emirates | [Apply](https://joinbytedance.com/search/7683878733241927941) | Sep 10 |
 | **Julius Baer** | University Graduate – Machine Learning Engineer 100% (f/m/d) | Zurich, Switzerland | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/zurich/university-graduate---machine-learning-engineer-100---f-m-d-_r-19676-1) | Sep 9 |
 | ↳ | University Graduate – AI Transformation Specialist 100% (f/m/d) | Zurich, Switzerland | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/zurich/university-graduate---ai-transformation-specialist-100---f-m-d-_r-19782-2) | Sep 9 |
-| **Capital One** | Associate, Data Analyst - New Grad, 2027 Start | Toronto, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/capital_one/job/toronto-on/associate--data-analyst---new-grad--2027-start_r999613-1) | Sep 8 |
-| **TD** | AI2 Data Science Associate (Graduate) | Toronto, Canada | [Apply](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/toronto-ontario/ai2-data-science-associate--graduate-_r_1506343) | Sep 7 |
-| ↳ | AI2 Applied Machine Learning Scientist (Graduate) | Toronto, Canada | [Apply](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/toronto-ontario/ai2-applied-machine-learning-scientist--graduate-_r_1506705) | Sep 7 |
-| **Canadian Tire** | New Graduate Program - 2027 Data Science Associate, Finance Rotational Program | Toronto, Canada · Calgary, Canada · Shrewsbury, United Kingdom | [Apply](https://canadiantirecorporation.wd3.myworkdayjobs.com/enterprise_external_careers_site/job/toronto-on/new-graduate-program---2027-data-science-associate--finance-rotational-program_jr164983) | Sep 4 |
-| **AstraZeneca** | 12 Month University Industrial Placement Student: Statistics | Macclesfield, United Kingdom | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/careers/job/uk---macclesfield/xmlname-12-month-university-industrial-placement-student--statistics_r-258893) | Sep 3 |
-| **Bank of Montreal (BMO)** | Machine Learning Developer (New or Recent Graduate) | Toronto, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/external/job/toronto-on-can/machine-learning-developer--new-or-recent-graduate-_r260024265) | Sep 3 |
-| **Airbus** | AGGP2027 - Graduate Expert in Automation and AI-Driven Development | Dubai, United Arab Emirates | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/stuttgart-area/aggp2027---graduate-expert-in-automation-and-ai-driven-development_jr10434787) | Sep 2 |
 
 ## Cybersecurity & IT
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
-| **PGIM** | Associate Surveillance Analyst Graduate – PGIM Ireland (12 month FTC) | Letterkenny, Ireland | [Apply](https://pru.wd5.myworkdayjobs.com/PGIM_Careers/job/Letterkenny-Ireland/Associate-Surveillance-Analyst-Graduate---PGIM-Ireland--12-month-FTC-_R-125488) | Nov 26 |
-| **Prudential Financial** | Associate Surveillance Analyst Graduate – PGIM Ireland (12 month FTC) | Letterkenny, Ireland | [Apply](https://pru.wd5.myworkdayjobs.com/Careers/job/Letterkenny-Ireland/Associate-Surveillance-Analyst-Graduate---PGIM-Ireland--12-month-FTC-_R-125488-1) | Nov 26 |
+| **Marmon** | Graduate Engineer Trainee | Bengaluru, India | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/IND_Bengaluru_Karnataka_8th-Floor-359499-502-4910/Graduate-Engineer-Trainee_JR0000047429) | Dec 7 |
+| **Ericsson** | MS IT Operations Support Engineer - KSA CSS GEN E Graduate Program | Riyadh, Saudi Arabia | [Apply](https://jobs.ericsson.com/careers/job/563121777710891) | Dec 3 |
+| **Jabil** | Graduate Trainnee | Maharashtra, India | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Ranjangaon/Graduate-Trainnee_J2465215) | Dec 3 |
+| ↳ | Graduate Trainee | Maharashtra, India | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Ranjangaon/Graduate-Trainee_J2465220) | Dec 3 |
+| **ProPharma Group** | Graduate opportunity- German speaking Medical Information Specialist | Remote, United Kingdom | [Apply](https://propharmagroup.wd1.myworkdayjobs.com/ppgcareers/job/United-Kingdom/Graduate-opportunity--German-speaking-Medical-Information-Specialist_JR11057) | Dec 3 |
+| **AXA** | Tech Graduate Program | Brussels, Belgium | [Apply](https://careers-en-axa.icims.com/jobs/31125/job) | Dec 1 |
+| **PGIM** | Associate Surveillance Analyst Graduate – PGIM Ireland (12 month FTC) | Letterkenny, Ireland | [Apply](https://pru.wd5.myworkdayjobs.com/PGIM_Careers/job/Letterkenny-Ireland/Associate-Surveillance-Analyst-Graduate---PGIM-Ireland--12-month-FTC-_R-125488) | Nov 25 |
+| **Prudential Financial** | Associate Surveillance Analyst Graduate – PGIM Ireland (12 month FTC) | Letterkenny, Ireland | [Apply](https://pru.wd5.myworkdayjobs.com/Careers/job/Letterkenny-Ireland/Associate-Surveillance-Analyst-Graduate---PGIM-Ireland--12-month-FTC-_R-125488-1) | Nov 25 |
 | **Fortinet** | Systems Engineer - Graduate Role - London, UK | Greater London, United Kingdom | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24977) | Nov 24 |
-| **Jabil** | graduate trainee | Maharashtra, India | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Ranjangaon/graduate-trainee_J2461061) | Nov 23 |
 | **RTX** | Graduate Engineer Development Program - Product Support Engineer (Electrical) | Mawson Lakes, Australia | [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/AU-SA-MAWSON-LAKES-111--1-11-Technology-Dr--BLDG-111/Graduate-Engineer-Development-Program---Product-Support-Engineer--Electrical-_01883651-1) | Nov 22 |
 | **Cohesity** | New College Graduate - Technical Support Engineer | Heredia Province, Costa Rica | [Apply](https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Heredia---Costa-Rica-Office/New-College-Graduate---Technical-Support-Engineer_R05253-1) | Nov 19 |
 | **Revolut** | Graduate Programme 2027: Information Security Engineer (Appsec) | <details><summary>7 locations</summary>Lesser Poland Voivodeship, Poland<br>Lisbon, Portugal<br>Porto, Portugal<br>Madrid, Spain<br>Dubai, United Arab Emirates<br>Barcelona, Spain<br>Greater London, United Kingdom</details> | [Apply](https://www.revolut.com/en-US/careers/position/graduate-programme-2027-information-security-engineer-appsec-19f09e6a-bb74-41bb-819c-bcdff217385f/) | Nov 19 |
 | ↳ | Graduate Programme 2027: Technology Services Specialist (IT Systems Engineer) | <details><summary>6 locations</summary>Lisbon, Portugal<br>Porto, Portugal<br>Lesser Poland Voivodeship, Poland<br>Madrid, Spain<br>Dubai, United Arab Emirates<br>Barcelona, Spain</details> | [Apply](https://www.revolut.com/en-US/careers/position/graduate-programme-2027-technology-services-specialist-it-systems-engineer-46dcb894-2592-4385-9bd7-ce4f632b4c47/) | Nov 19 |
-| **Rockwell Automation** | Firmware Security Engineer – Fresh Graduate | Singapore, Singapore | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Singapore-Singapore/Firmware-Security-Engineer---Fresh-Graduate_R26-9120-1) | Nov 19 |
 | **LSEG** | Graduate Associate (Cyber Security) | Colombo, Sri Lanka | [Apply](https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/Colombo-Sri-Lanka/Graduate-Associate--Cyber-Security-_R0125413) | Nov 18 |
+| **Rockwell Automation** | Firmware Security Engineer – Fresh Graduate | Singapore, Singapore | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Singapore-Singapore/Firmware-Security-Engineer---Fresh-Graduate_R26-9120-1) | Nov 18 |
 | **ProPharma Group** | Medical Information Specialist - Life Science Graduate | Windsor, United Kingdom (remote) | [Apply](https://propharmagroup.wd1.myworkdayjobs.com/ppgcareers/job/windsor/medical-information-specialist---life-science-graduate_jr10617) | Nov 6 |
 | **Amazon** | Graduate Safety Specialist | Sydney, Australia | [Apply](https://www.amazon.jobs/en/jobs/10597401) | Nov 5 |
-| **Cohesity** | Technical Support Engineer - Graduate | Sofia, Bulgaria | [Apply](https://cohesity.wd5.myworkdayjobs.com/cohesity_careers/job/sofia---bulgaria-office/technical-support-engineer---graduate_r05238) | Nov 5 |
 | **Ultra Electronics Holdings Plc** | Graduate Systems Engineer | Maidenhead, United Kingdom | [Apply](https://ultra.wd3.myworkdayjobs.com/ultra-careers/job/maidenhead-gbr/graduate-systems-engineer_req-12546-2) | Nov 5 |
 | **Ultra Intelligence and Communications** | Graduate Systems Engineer | Maidenhead, United Kingdom | [Apply](https://ultra.wd3.myworkdayjobs.com/uiccareers/job/maidenhead-gbr/graduate-systems-engineer_req-12546-1) | Nov 5 |
 | **Arch Capital Group Ltd** | Technology & Change Graduate Programme 2027 | Greater London, United Kingdom | [Apply](https://archgroup.wd1.myworkdayjobs.com/careers/job/london-united-kingdom/technology---change-graduate-programme-2027_r26_1213) | Nov 4 |
+| **Cohesity** | Technical Support Engineer - Graduate | Sofia, Bulgaria | [Apply](https://cohesity.wd5.myworkdayjobs.com/cohesity_careers/job/sofia---bulgaria-office/technical-support-engineer---graduate_r05238) | Nov 4 |
 | **Barclays** | 2027 Technology Cyber and Security Graduate Programme Knutsford | Knutsford, United Kingdom | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/knutsford-radbroke-hall/xmlname-2027-technology-cyber-and-security-graduate-programme-knutsford_jr-0000129373-1) | Nov 2 |
 | **Procter & Gamble** | New Graduates 2027: Information Technology Manager | Sainte-Savine, France | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/istanbul-general-office/new-graduates-2027--information-technology-manager_r000161487) | Nov 2 |
 | **ABB** | Newly Graduate Cyber Security Project Engineer | Ballerup, Denmark | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/ballerup-region-hovedstaden-denmark/newly-graduate-cyber-security-project-engineer_jr00050007) | Oct 30 |
@@ -267,14 +246,13 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | Systems Design Engineer - Graduate Programme 2027 | Bristol, United Kingdom | [Apply](https://mbda.wd3.myworkdayjobs.com/mbda-uk/job/bristol/systems-design-engineer---graduate-programme-2027_r37833) | Oct 21 |
 | **Leonardo** | Graduate Test Systems Engineer | City of Edinburgh · Newcastle upon Tyne, United Kingdom | [Apply](https://leonardocompany.wd3.myworkdayjobs.com/leonardocareersite/job/gb---edinburgh/graduate-test-systems-engineer_r0033992) | Oct 17 |
 | ↳ | Graduate Systems Engineer (Customer Support) | City of Edinburgh, United Kingdom · England, United Kingdom · Overstrand Local Municipality, South Africa (remote) | [Apply](https://leonardocompany.wd3.myworkdayjobs.com/leonardocareersite/job/gb---luton---cap-green-300/graduate-systems-engineer--customer-support-_r0033420) | Oct 17 |
-| **Bord Gais Energy Ltd** | Technology Graduate | England, United Kingdom | [Apply](https://centrica.wd3.myworkdayjobs.com/centrica/job/flexible/technology-graduate_r0090937) | Oct 14 |
+| **Centrica** | Technology Graduate | England, United Kingdom | [Apply](https://centrica.wd3.myworkdayjobs.com/centrica/job/flexible/technology-graduate_r0090937) | Oct 14 |
 | **RTX** | Graduate Integrated Product Support Engineer | Malvern Hills, United Kingdom | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/malvern-worcestershire/graduate-integrated-product-support-engineer_01881548) | Oct 14 |
-| **McKesson** | Analyst, IT Vendor Management – New Grad Opportunity | Mississauga, Canada | [Apply](https://mckesson.wd3.myworkdayjobs.com/external_careers/job/can-on-mississauga/analyst--it-vendor-management---new-grad-opportunity_jr0153988) | Oct 5 |
 | **Thales** | 2027 Material Planning Graduate | Belfast, United Kingdom | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/belfast/xmlname-2027-material-planning-graduate_r0337801) | Oct 5 |
-| ↳ | 2027 Systems Engineering Graduate | <details><summary>5 locations, United Kingdom</summary>Stockport<br>Glasgow<br>Belfast<br>Crawley<br>Templecombe</details> | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/cheadle/xmlname-2027-systems-engineering-graduate_r0337854) | Oct 4 |
+| **McKesson** | Analyst, IT Vendor Management – New Grad Opportunity | Mississauga, Canada | [Apply](https://mckesson.wd3.myworkdayjobs.com/external_careers/job/can-on-mississauga/analyst--it-vendor-management---new-grad-opportunity_jr0153988) | Oct 4 |
+| **Thales** | 2027 Systems Engineering Graduate | <details><summary>5 locations, United Kingdom</summary>Stockport<br>Glasgow<br>Belfast<br>Crawley<br>Templecombe</details> | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/cheadle/xmlname-2027-systems-engineering-graduate_r0337854) | Oct 4 |
 | ↳ | 2027 Industrial Information Systems Graduate | Belfast, United Kingdom | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/belfast/xmlname-2027-industrial-information-systems-graduate_r0337802-1) | Oct 4 |
 | **Roche** | UK License to Operate (LTO) Graduate Rotation Programme (2 years) | Welwyn Hatfield, United Kingdom | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/welwyn/uk-license-to-operate--lto--graduate-rotation-programme--2-years-_202610-124933) | Oct 1 |
-| **Valeo** | Graduate In Training Program (GIT), IT Helpdesk | Cairo, Egypt | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/cairo/graduate-in-training-program--git---it-helpdesk_req2026081953) | Oct 1 |
 | **FTI Consulting** | 2027 Graduate Scheme, Cyber Security | Greater London, United Kingdom | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/fticonsultingcareers/job/london-united-kingdom/xmlname-2027-graduate-scheme--cyber-security_jr260938) | Sep 30 |
 | **Intact** | New Grad Tech Development Program – Cybersecurity Stream | Toronto · Mount Royal, Canada | [Apply](https://intactfc.wd3.myworkdayjobs.com/intactfc/job/toronto-ontario-can/new-grad-tech-development-program---cybersecurity-stream_r155808) | Sep 28 |
 | **Viridien** | IT Support (Graduate)- Services Team | Mid Sussex, United Kingdom | [Apply](https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/haywards-heath-united-kingdom/it-support--graduate---services-team_jr101498-1) | Sep 28 |
@@ -288,14 +266,12 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Hewlett Packard Enterprise** | Networking Presales Graduate - Belgium | Flemish Brabant, Belgium | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/diegem-flemish-brabant-belgium/networking-presales-graduate---belgium_1210028-1) | Sep 16 |
 | **Julius Baer** | University Graduate – Program Associate 100% (f/m/d) | Zurich, Switzerland | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/zurich/university-graduate---program-associate-100---f-m-d-_r-19723-1) | Sep 9 |
 | ↳ | University Graduate – Global Network Management Specialist 100% (f/m/d) | Zurich, Switzerland | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/zurich/university-graduate---global-network-management-specialist-100---f-m-d-_r-19756) | Sep 9 |
-| **Cummins** | 2027 Early Career - Electronic Systems Engineer - Software | Wuhan, China | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437222) | Sep 7 |
-| **Airbus** | AGGP2027 – Graduate Air to Air refuelling Systems Engineer | Getafe, Spain | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/getafe-area/aggp2027---air-to-air-refuelling-systems-engineer_jr10429208) | Sep 2 |
-| **Ericsson** | 2027 New Graduates - Network Engineer | Dongcheng District · Nanjing City, China | [Apply](https://jobs.ericsson.com/careers/job/563121777144160) | Sep 2 |
 
 ## Product Management & UX Design
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
+| **Cigna Group** | Job Description: Graduate Associate, Product Development | Kowloon, Hong Kong | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/HKGN-348-Kwun-Tong-Road/Job-Description--Graduate-Associate--Product-Development_26014949) | Dec 7 |
 | **KBR** | Graduate Program - Commercial Graduate | Sydney · Perth · Adelaide, Australia | [Apply](https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Sydney-New-South-Wales-Australia/Graduate-Program---Commercial-Graduate_R2132130) | Nov 30 |
 | **Zurich Insurance** | Product Management - Zurich Graduate | Lisbon, Portugal | [Apply](https://www.careers.zurich.com/job/Lisboa-Product-Management-Zurich-Graduate/1378392957/) | Nov 24 |
 | **Sanofi** | 2027 Digital Graduate Program, Product Analyst | Toronto, Canada | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Toronto-ON/XMLNAME-2027-Digital-Graduate-Program--Product-Analyst_R2878933-1) | Nov 20 |
@@ -319,15 +295,19 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Glaxosmithkline Plc** | Chemical Engineering (MSAT) Graduate Programme, Italy, 2027 | Russia | [Apply](https://gsk.wd5.myworkdayjobs.com/gskcareers/job/italy---rosia/chemical-engineering--msat--graduate-programme--italy--2027_448604) | Sep 29 |
 | **Applied Materials** | Technical Project/Program Management-LSP-Shanghai-Y2027 Graduate | Szczecin, Poland | [Apply](https://amat.wd1.myworkdayjobs.com/external/job/shanghaichn/technical-project-program--management-lsp-shanghai-y2027-graduate_r2629209) | Sep 23 |
 | **Jabil** | Graduate Trainee Program Maintenance Technician | Osijek, Croatia | [Apply](https://jabil.wd5.myworkdayjobs.com/jabil_careers/job/osijek/apprentice-maintenance-technician_j2463916) | Sep 21 |
-| **ByteDance** | Immigration Program Specialist Graduate (Work Visa Services) - 2027 Start | Singapore, Singapore | [Apply](https://joinbytedance.com/search/7681632450271365429) | Sep 4 |
-| **AstraZeneca** | 12 Month University Industrial Placement Student (UIPS): Discovery Sciences | Cambridge, United Kingdom | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/careers/job/uk---cambridge/xmlname-12-month-university-industrial-placement-student--uips---discovery-sciences_r-258222) | Sep 3 |
-| ↳ | 12 Month University Industrial Placement Student: Process Engineering | Macclesfield, United Kingdom | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/careers/job/uk---macclesfield/xmlname-12-month-university-industrial-placement-student--process-engineering_r-258889-1) | Sep 3 |
-| **Stanley Black & Decker** | Graduate Program Engineering (CAE) - SLP | Idstein, Germany | [Apply](https://sbdinc.wd1.myworkdayjobs.com/stanley_black_decker_career_site/job/rheingau-taunus-kreis-idstein-deutschland/graduate-program-engineering--cae----slp_req-1000049737) | Aug 5 |
 
 ## Finance & Accounting
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
+| **Lloyds Bank** | Corporate Banking Graduate Role - Crown Dependencies | Douglas, Isle of Man · St Peter Port, Guernsey | [Apply](https://lbg.wd3.myworkdayjobs.com/LBG_Careers/job/Douglas-Villiers-House/Corporate-Banking-Graduate-Role---Crown-Dependencies--_165971-1) | Dec 3 |
+| **Oliver Wyman** | Graduate Valuer | Brisbane, Australia | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Brisbane---111-Eagle/Graduate-Valuer_R_375024) | Dec 3 |
+| **mthree** | Junior Fund Accountant - Graduate Opportunities | Remote, Poland | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4733296006) | Dec 2 |
+| **Oliver Wyman** | 2027 Marsh Graduate Programme - Finance degree | Stellenbosch Local Municipality, South Africa · Zoetermeer, Netherlands | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Stellenbosch---Dorp/XMLNAME-2027-Marsh-Graduate-Programme---Finance-degree_R_371810) | Dec 2 |
+| **Rothesay** | 2027 Graduate Programme - Quantitative Credit Risk Trader | Greater London, United Kingdom | [Apply](https://job-boards.greenhouse.io/rothesaygraduates/jobs/8811239002) | Dec 2 |
+| **BP** | One Subsurface Program – Petrophysics Graduate - Trinidad | Port of Spain, Trinidad and Tobago | [Apply](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Trinidad-and-Tobago---Port-Of-Spain/One-Subsurface-Program---Petrophysics-Graduate---Trinidad_RQ118668) | Dec 1 |
+| **NCR Atleos** | Graduate Finance Analyst | Dundee, United Kingdom | [Apply](https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Graduate-Finance-Analyst_R1155214-1) | Dec 1 |
+| **PETRONAS Canada** | Accounts Payable New Grad | Calgary, Canada | [Apply](https://petronascanada.wd3.myworkdayjobs.com/PETRONASCanada/job/Calgary/Accounts-Payable-New-Grad_R0001896) | Dec 1 |
 | **Oliver Wyman** | Ejecutivo Comercial New Graduate | Mexicali, Mexico | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Mexicali---Cetys-2799/Ejecutivo-Comercial-New-Graduate_R_371897) | Nov 27 |
 | **CIBC** | Associate, Commercial Banking Associate Program – New Grad - Automotive Finance, Ontario Region | Toronto, Canada (remote) | [Apply](https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Associate--Commercial-Banking-Associate-Program---New-Grad---Automotive-Finance--Ontario-Region_2624757) | Nov 26 |
 | **Ovintiv** | New Graduate Accountant | Calgary, Canada | [Apply](https://ovintiv.wd3.myworkdayjobs.com/ovintivcareers/job/Calgary-AB-CA/New-Graduate-Accountant_R2617) | Nov 25 |
@@ -343,10 +323,9 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **State National** | Markel European Graduate Programme 2027 | Rotterdam, Netherlands | [Apply](https://markelcorp.wd5.myworkdayjobs.com/globalcareers/job/rotterdam---nld/markel-european-graduate-programme-2027_r0023991) | Nov 11 |
 | **State Street** | Early Careers Finance/Economics/Accounting - Associate Level | Manila, Philippines | [Apply](https://statestreet.wd1.myworkdayjobs.com/global/job/philippines-manila/early-careers-finance-accounting--associate-level_r-791221-1) | Nov 11 |
 | **Aon** | Aon Graduate Programme 2027 - Insurance Actuarial Consulting – Modelling and Technology | Greater London, United Kingdom | [Apply](https://uk-careers-aon.icims.com/jobs/107784/job) | Nov 9 |
-| **PricewaterhouseCoopers (PwC)** | M&A Graduate Rotation Program - September 2027 | Brussels, Belgium | [Apply](https://pwc.wd3.myworkdayjobs.com/global_campus_careers/job/brussels/m-a-graduate-rotation-program---september-2027_772612wd) | Nov 5 |
 | **Amazon** | Amazon Finance Rotational Program (AFRP) - Operations Finance, Early Career - 2027 | Toronto, Canada | [Apply](https://www.amazon.jobs/en/jobs/10597229) | Nov 4 |
+| **PricewaterhouseCoopers (PwC)** | M&A Graduate Rotation Program - September 2027 | Brussels, Belgium | [Apply](https://pwc.wd3.myworkdayjobs.com/global_campus_careers/job/brussels/m-a-graduate-rotation-program---september-2027_772612wd) | Nov 4 |
 | **American International Group** | Early Career Underwriting Analyst, Financial Lines | Sydney, Australia | [Apply](https://aig.wd1.myworkdayjobs.com/early_careers/job/sydney/early-career-underwriting-analyst--financial-lines_jr2604324) | Nov 3 |
-| **Ocado Group** | Finance Graduate 2027 | Welwyn Hatfield, United Kingdom (remote) | [Apply](https://careers.ocadogroup.com/jobs/details?gh_jid=5012151101&gh_jid=5012151101) | Nov 2 |
 | **Procter & Gamble** | New Graduates 2027: Finance Manager | Sainte-Savine, France | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/istanbul-general-office/new-graduates-2027--finance-manager_r000160912) | Nov 2 |
 | ↳ | New Graduates 2027: Purchases Manager | Sainte-Savine, France | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/istanbul-general-office/new-graduates-2027--purchases-manager_r000160917) | Nov 2 |
 | **Allens Operations Pty Ltd** | Graduate Accountant | Sydney, Australia | [Apply](https://allens.wd3.myworkdayjobs.com/allens/job/sydney/graduate-accountant_jr00001479) | Nov 1 |
@@ -357,11 +336,11 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | 2027 Graduate Financial Analyst - Corporate Finance (Technology) | Frankfurt, Germany | [Apply](https://hl.wd1.myworkdayjobs.com/campus/job/frankfurt-germany/xmlname-2027-graduate-financial-analyst---corporate-finance--technology-_r3718) | Oct 30 |
 | **PETRONAS Canada** | Accounting Analyst, Master Data New Grad | Calgary, Canada | [Apply](https://petronascanada.wd3.myworkdayjobs.com/petronascanada/job/calgary/accounting-analyst--master-data-new-grad_r0001854) | Oct 30 |
 | **PricewaterhouseCoopers (PwC)** | Graduate, Tax | St Peter Port, Guernsey | [Apply](https://pwc.wd3.myworkdayjobs.com/global_campus_careers/job/saint-peter-port/graduate--tax_771250wd) | Oct 29 |
-| ↳ | Graduate, External Audit | St Helier, Jersey | [Apply](https://pwc.wd3.myworkdayjobs.com/global_campus_careers/job/saint-helier/graduate--external-audit_771108wd) | Oct 29 |
+| ↳ | Graduate, External Audit | St Helier, Jersey | [Apply](https://pwc.wd3.myworkdayjobs.com/global_campus_careers/job/saint-helier/graduate--external-audit_771108wd) | Oct 28 |
 | **AstraZeneca** | Finance Graduate | Dublin, Ireland | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/careers/job/ireland---dublin-college-park/finance-graduate_r-262476-2) | Oct 27 |
 | **Houlihan Lokey** | Graduate Financial Analyst - Corporate Finance (M&A) | Sydney, Australia | [Apply](https://hl.wd1.myworkdayjobs.com/campus/job/sydney-australia/graduate-financial-analyst---corporate-finance--m-a-_r3671) | Oct 23 |
 | **The Toro Company** | Graduate Accountant | Adelaide, Australia | [Apply](https://ttc.wd1.myworkdayjobs.com/aus1/job/adelaide-sa/graduate-accountant_jr17496) | Oct 15 |
-| **Bord Gais Energy Ltd** | Finance Graduate | England, United Kingdom | [Apply](https://centrica.wd3.myworkdayjobs.com/centrica/job/flexible/finance-graduate_r0090939) | Oct 14 |
+| **Centrica** | Finance Graduate | England, United Kingdom | [Apply](https://centrica.wd3.myworkdayjobs.com/centrica/job/flexible/finance-graduate_r0090939) | Oct 14 |
 | **Aon** | Aon Graduate Programme 2027 - Insurance Actuarial Consulting & Reinsurance Analytics | Greater London, United Kingdom | [Apply](https://uk-careers-aon.icims.com/jobs/107781/job) | Oct 12 |
 | **Nissan** | Finance Graduate | Giza, Egypt | [Apply](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/giza/finance-graduate_r00215153) | Oct 8 |
 | **FMC Corporation** | Finance Graduate (42 month Fixed Term Contract) | Cork, Ireland | [Apply](https://fmc.wd12.myworkdayjobs.com/fmc/job/cork-ireland/finance-graduate--42-month-fixed-term-contract-_r-2247) | Oct 6 |
@@ -388,18 +367,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | University Graduate – Client Coverage & Advisory 100% (f/m/d) | Dubai Emirate, United Arab Emirates | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/dubai/university-graduate---client-coverage---advisory-100---f-m-d-_r-19771-2) | Sep 9 |
 | ↳ | University Graduate – Investment Management Specialist 100% (f/m/d) | Hong Kong, China | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/hong-kong/university-graduate---investment-management-specialist-100---f-m-d-_r-19745-2) | Sep 9 |
 | ↳ | University Graduate – Fund Specialist Hong Kong 100% (f/m/d) | Hong Kong, China | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/hong-kong/university-graduate---fund-specialist-hong-kong-100---f-m-d-_r-19732-2) | Sep 9 |
-| **Elsevier** | Finance Graduate Programme | City of Westminster, United Kingdom | [Apply](https://relx.wd3.myworkdayjobs.com/elsevierjobs/job/london-strand/finance-graduate-programme_r118373-1) | Sep 8 |
-| **RELX** | Finance Graduate Programme | City of Westminster, United Kingdom | [Apply](https://relx.wd3.myworkdayjobs.com/relx/job/london-strand/finance-graduate-programme_r118373-2) | Sep 8 |
-| **Canadian Tire** | New Graduate Program - 2027 Finance Associate Analyst Rotational Program | Toronto, Canada | [Apply](https://canadiantirecorporation.wd3.myworkdayjobs.com/enterprise_external_careers_site/job/toronto-on/new-graduate-program---2027-finance-associate-analyst-rotational-program_jr164421) | Sep 4 |
-| **Airbus** | AGGP2027 – Graduate Purchasing Manager (buyer) in Equipment and System | Cluj-Napoca, Romania | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/toulouse-area/aggp2027---graduate-purchasing-manager--buyer--in-equipment-and-system_jr10428554) | Sep 2 |
-| **Bank of Montreal (BMO)** | BMO Capital Markets New Grad 2027 Corporate Banking Analyst, Toronto – Real Estate | Toronto, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/external/job/toronto-on-can/bmo-capital-markets-new-grad-2027--corporate-banking-analyst--toronto---real-estate_r260021186) | Sep 2 |
-| **BDO Canada** | New Grad: Junior Accountant, Assurance - Brandon (May 2027) | Brandon, Canada | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Brandon/New-Grad--Junior-Accountant--Assurance---Brandon--May-2027-_JR6999) | Sep 2 |
-| **CIBC** | Associate, Commercial Banking Associate Program – New Grad - Quebec - Bilingual | Quebec · Montreal, Canada (remote) | [Apply](https://cibc.wd3.myworkdayjobs.com/campus/job/montreal-qc/associate--commercial-banking-associate-program---new-grad---quebec---bilingual_2618150) | Sep 2 |
-| **ING** | Graduate TMT & Healthcare | Madrid, Spain (remote) | [Apply](https://ing.wd3.myworkdayjobs.com/icsgblcor/job/madrid-va-de-los-poblados/graduate-tmt---healthcare_req-10120398-1) | Sep 2 |
-| **BDO Canada** | New Grad: Junior Accountant, Assurance (Greater Toronto Area Offices) - Fall 2028 | Oakville · Toronto, Canada | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/New-Grad--Junior-Accountant--Assurance--Greater-Toronto-Area-Offices----Fall-2028_JR6964) | Aug 27 |
-| ↳ | New Grad: Junior Accountant, Assurance - Red Deer (September 2027) | Red Deer, Canada | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Red-Deer/New-Grad--Junior-Accountant--Assurance---Red-Deer--September-2027-_JR6380) | Jul 1 |
-| ↳ | New Grad: Junior Accountant, Assurance - Calgary (September 2027) | Calgary, Canada | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Calgary---8th-Ave-SW/New-Grad--Junior-Accountant--Assurance---Calgary--September-2027-_JR6037) | Mar 21 |
-| ↳ | New Grad: Junior Accountant, Assurance (Greater Toronto Area Offices) - Fall 2027 | Oakville · Toronto, Canada | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/New-Grad--Junior-Accountant--Assurance--Greater-Toronto-Area-Offices----Fall-2027_JR5359) | Jan 5 |
 
 ## Quant & Trading
 
@@ -412,45 +379,47 @@ Newest roles first. Date Posted = when the employer posted the role.
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
-| **Alan** | Sales Graduate Program 🇫🇷 | Bordeaux · Paris, France | [Apply](https://jobs.ashbyhq.com/alan/d338f620-6e75-498a-b62b-e45af859a989) | Nov 30 |
-| **WTW** | Junior Consultant / Graduate — Employee Experience (EX) - CDI H/F | Puteaux, France | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607491) | Nov 30 |
+| **WTW** | 2027 Retirement Actuarial Graduate Trainee Consultant Programme, Reigate | Reigate and Banstead, United Kingdom | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605256) | Dec 4 |
+| **Ericsson** | Project Planner Graduate - KSA CSS GEN E Graduate Program | Riyadh, Saudi Arabia | [Apply](https://jobs.ericsson.com/careers/job/563121777710462) | Dec 3 |
+| **GHD** | Graduate Consultant | Greater London, United Kingdom | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28890) | Dec 3 |
+| **Leonardo** | Graduate Project Risk Manager | England, United Kingdom · Overstrand Local Municipality, South Africa | [Apply](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Luton---Cap-Green-300/Graduate-Project-Risk-Manager_R0035863) | Dec 3 |
+| **Siemens** | Strategic Pricing Analyst, New Grad Opportunity, (12 months contract) | Oakville, Canada | [Apply](https://jobs.siemens.com/en_US/externaljobs/JobDetail/526527) | Dec 3 |
+| **Bosch** | Junior Automation&Electrification Specialist - Graduate Specialist Program (m/f/d) | Cernusco sul Naviglio, Italy | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164828989) | Dec 2 |
+| **WTW** | Early Careers: 2027 Graduate Actuarial Analyst - Retirement Consulting-Gurugram | Gurgaon, India | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202604932) | Dec 2 |
+| **Sandvik** | Business Graduate - 2027 Rotational Program | Newcastle, Australia | [Apply](https://sandvik.wd3.myworkdayjobs.com/sandvik-jobs/job/Australia-NSW-Newcastle-Heatherbrae/Business-Graduate---2027-Rotational-Program_R0100229) | Dec 1 |
+| **Visa** | Consulting & Analytics Graduate | <details><summary>7 locations</summary>Warsaw, Poland<br>Madrid, Spain<br>Prague, Czechia<br>Istanbul, Turkey<br>Bratislava, Slovakia<br>Sofia, Bulgaria<br>Paris, France</details> | [Apply](https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/PL---Warsaw-Poland/Consulting---Analytics-Graduate_REF089686W-1) | Dec 1 |
 | **Ciena** | Business Intelligence & Data Informatics - Associate New Grad | Ottawa, Canada | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Business-Intelligence---Data-Informatics---Associate-New-Grad_R032191) | Nov 26 |
 | **Hewlett Packard Enterprise** | Channel Sales Graduate | City of London, United Kingdom | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/London-London/Channel-Sales-Graduate_1216770) | Nov 26 |
 | **Oliver Wyman** | Business Development and Engagement Graduate | Greater London · City of London, United Kingdom | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/London---Tower-Place-East/Business-Development-and-Engagement-Graduate_R_374355) | Nov 26 |
-| **Visa** | Consulting & Analytics Graduate | <details><summary>6 locations</summary>Madrid, Spain<br>Prague, Czechia<br>Istanbul, Turkey<br>Bratislava, Slovakia<br>Sofia, Bulgaria<br>Paris, France</details> | [Apply](https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/ES---Madrid-Spain/Consulting---Analytics-Graduate_REF088620W-1) | Nov 26 |
-| **Oliver Wyman** | Recent graduate / Junior Financial Lines Broking Assistant | Lisbon, Portugal · Gagnoa, Ivory Coast | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Lisbon---Antonio/Recent-graduate---Junior-Financial-Lines-Broking-Assistant_R_369910) | Nov 25 |
-| **WSP** | Graduate Consultant - Digital | Noida · Bengaluru, India | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100085) | Nov 25 |
-| **LSEG** | AI Product & Business Graduate Associate | Greater London, United Kingdom | [Apply](https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/London-United-Kingdom/AI-Product---Business-Graduate-Associate_R0125570) | Nov 24 |
+| ↳ | Recent graduate / Junior Financial Lines Broking Assistant | Lisbon, Portugal · Gagnoa, Ivory Coast | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Lisbon---Antonio/Recent-graduate---Junior-Financial-Lines-Broking-Assistant_R_369910) | Nov 25 |
+| **LSEG** | AI Product & Business Graduate Associate | Greater London, United Kingdom | [Apply](https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/London-United-Kingdom/AI-Product---Business-Graduate-Associate_R0125570) | Nov 23 |
 | **Zurich Insurance** | Data Analytic - Zurich Graduate | Lisbon, Portugal | [Apply](https://www.careers.zurich.com/job/Lisboa-Data-Analytic-Zurich-Graduate/1378289457/) | Nov 23 |
 | **Jones Lang LaSalle (JLL)** | Graduate | Sydney, Australia | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Sydney-NSW/Graduate_REQ536504) | Nov 20 |
-| **Celonis** | Associate Technology Consultant - Galaxy Graduate Program (German/French Speaking) | Madrid, Spain | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8209085003?gh_jid=8209085003) | Nov 19 |
-| ↳ | Associate Technology Consultant - Galaxy Graduate Program | Munich, Germany · Bengaluru, India | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8209080003?gh_jid=8209080003) | Nov 19 |
-| ↳ | Associate AI and Data Consultant - Galaxy Graduate Program | Munich, Germany | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8209081003?gh_jid=8209081003) | Nov 19 |
-| **Revolut** | Business Development Graduate (Revolut People) | <details><summary>6 locations</summary>Lesser Poland Voivodeship, Poland<br>Porto, Portugal<br>Dublin, Ireland<br>Madrid, Spain<br>Barcelona, Spain<br>Greater London, United Kingdom</details> | [Apply](https://www.revolut.com/en-US/careers/position/business-development-graduate-revolut-people-991a3d60-7692-4832-a68a-45036419474f/) | Nov 19 |
 | **TD** | ACS Damage Insurance – Personal Lines Graduate \| Bilingual Auto Claims Advisor (French/English) | Montreal, Canada | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Montral-Qubec/ACS-Damage-Insurance---Personal-Lines-Graduate---Bilingual-Auto-Claims-Advisor--French-English-_R_1523211-1) | Nov 19 |
 | **Ledcor Industries Inc** | Project Coordinator - Utilities (New Graduate) (June 2027) | <details><summary>4 locations, Canada</summary>Toronto<br>Saskatoon<br>Edmonton<br>Vancouver</details> | [Apply](https://ledcor.wd3.myworkdayjobs.com/Ledcor_External/job/Edmonton-AB/Project-Coordinator---Utilities--New-Graduate---June-2027-_R31805-1) | Nov 18 |
 | **Oliver Wyman** | Marsh Risk Early Career Program, New Grads 2027 – Calgary | Calgary, Canada | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Calgary---3rd-Avenue-SW/Marsh-Risk-Early-Career-Program--New-Grads-2027---Calgary_R_373188) | Nov 18 |
-| ↳ | Marsh Risk Early Career Program, New Grads 2027 – Montreal | Montreal, Canada | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Montreal---1-Place-Ville-Marie/Marsh-Risk-Early-Career-Program--New-Grads-2027---Montreal_R_373191) | Nov 18 |
 | ↳ | Marsh Risk Early Career Program, New Grads 2027 – Toronto | Toronto · Bremner, Canada | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Toronto---Bremner/Marsh-Risk-Early-Career-Program--New-Grads-2027---Toronto_R_373183) | Nov 18 |
-| **TikTok** | Electronics & Books, Account Manager Graduate (TikTok Shop - Electronics) - 2027 Start - 2027 Start | Greater London, United Kingdom | [Apply](https://lifeattiktok.com/search/7709548369753311541) | Nov 18 |
-| **WSP** | Graduate Consultant - Real Estate Advisory | Jeddah, Saudi Arabia | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99464) | Nov 18 |
 | **Accenture** | Graduate - Business Analyst | Kuala Lumpur, Malaysia | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kuala-Lumpur-Exchange-106/Graduate---Business-Analyst_14931350) | Nov 17 |
 | **ING** | International Talent Program: Business Banking Graduate | Sydney, Australia | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Sydney/International-Talent-Program--Business-Banking-Graduate_REQ-10117590-1) | Nov 17 |
+| **Oliver Wyman** | Marsh Risk Early Career Program, New Grads 2027 – Montreal | Montreal, Canada | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Montreal---1-Place-Ville-Marie/Marsh-Risk-Early-Career-Program--New-Grads-2027---Montreal_R_373191) | Nov 17 |
 | **DXC Technology** | Microsoft Power Platform – Technical Consultant (Fresh Graduate) | Dubai Emirate, United Arab Emirates | [Apply](https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/are---du---dubai/microsoft-power-platform---technical-consultant--fresh-graduate-_51594674) | Nov 16 |
 | ↳ | ServiceNow Technical Consultant (Fresh Graduate) | Dubai Emirate, United Arab Emirates | [Apply](https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/are---du---dubai/servicenow-technical-consultant--fresh-graduate-_51594671) | Nov 16 |
+| **GHD** | Graduate Electrical Consultant | Newcastle upon Tyne, United Kingdom | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28892) | Nov 16 |
 | **LSEG** | Graduate Associate (Business Analyst) | Colombo, Sri Lanka | [Apply](https://lseg.wd3.myworkdayjobs.com/graduate_careers/job/colombo-sri-lanka/graduate-associate--business-analyst-_r0125220) | Nov 15 |
+| **Celonis** | Associate Technology Consultant - Galaxy Graduate Program | Bengaluru, India | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8203121003?gh_jid=8203121003) | Nov 13 |
 | **Aon** | Aon Graduate Programme 2027 - Insurance Actuarial Consulting- CTS | Greater London, United Kingdom | [Apply](https://uk-careers-aon.icims.com/jobs/107785/job) | Nov 12 |
 | **Hewlett Packard Enterprise** | Graduate Solutions Business Manager | England, United Kingdom | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/winnersh-berkshire-united-kingdom/graduate-solutions-business-manager_1216762) | Nov 10 |
 | ↳ | Technology Consultant Graduate | England, United Kingdom | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/winnersh-berkshire-united-kingdom/technology-consultant-graduate_1215175) | Nov 10 |
 | **Applied Materials** | Sales Operations-Shanghai-New Graduate | Szczecin, Poland | [Apply](https://amat.wd1.myworkdayjobs.com/external/job/shanghaichn/sales-operations-new-graduate-shanghai_r2628605) | Nov 6 |
 | **Bank of Montreal (BMO)** | BMO Personal & Business Banking Development Program (New Graduate) - 2 Year Program | Toronto, Canada | [Apply](https://bmo.wd3.myworkdayjobs.com/external/job/toronto-on-can/bmo-personal---business-banking-development-program--new-graduate----2-year-program_r260031068) | Nov 6 |
-| **BP** | Graduate - Upstream - Geology - AZ | Baku, Azerbaijan | [Apply](https://bpinternational.wd3.myworkdayjobs.com/bpearlycareers/job/azerbaijan---baku/graduate---upstream---geology---az_rq116170) | Nov 6 |
-| ↳ | Graduate - Upstream- Geomechanics/PPFG - AZ | Baku, Azerbaijan | [Apply](https://bpinternational.wd3.myworkdayjobs.com/bpearlycareers/job/azerbaijan---baku/graduate---upstream--geomechanics-ppfg---az_rq117985) | Nov 6 |
 | **LSEG** | Business Graduate Associate (Finance) | Bengaluru, India | [Apply](https://lseg.wd3.myworkdayjobs.com/graduate_careers/job/ind-blr-divyasree-technopolis/business-graduate-associate--finance-_r0125039) | Nov 6 |
+| **BP** | Graduate - Upstream - Geology - AZ | Baku, Azerbaijan | [Apply](https://bpinternational.wd3.myworkdayjobs.com/bpearlycareers/job/azerbaijan---baku/graduate---upstream---geology---az_rq116170) | Nov 5 |
+| ↳ | Graduate - Upstream- Geomechanics/PPFG - AZ | Baku, Azerbaijan | [Apply](https://bpinternational.wd3.myworkdayjobs.com/bpearlycareers/job/azerbaijan---baku/graduate---upstream--geomechanics-ppfg---az_rq117985) | Nov 5 |
 | **Hong Leong Bank Berhad** | Graduate Trainee Program - Business & Corporate Banking | Kuala Lumpur, Malaysia | [Apply](https://hlb.wd3.myworkdayjobs.com/hlbcareers/job/hlt-hong-leong-tower/graduate-trainee-program---business---corporate-banking_jr0000026863) | Nov 5 |
 | **FTI Consulting** | Graduate Consultant, Corporate Finance | Hong Kong, China | [Apply](https://fticonsulting.wd108.myworkdayjobs.com/fticonsultingcareers/job/hong-kong-hong-kong/graduate-consultant--corporate-finance_jr261776) | Nov 4 |
-| **HubSpot** | Graduate Opportunity: Business Development Representative | Sydney, Australia (remote) | [Apply](https://www.hubspot.com/careers/jobs/8354521?gh_jid=8354521) | Nov 4 |
-| ↳ | Graduate Opportunity: Sales & Business Development Representative | Sydney, Australia (remote) | [Apply](https://www.hubspot.com/careers/jobs/8223364?gh_jid=8223364) | Nov 4 |
+| **HubSpot** | Graduate Opportunity: Business Development Representative | Sydney, Australia (remote) | [Apply](https://careers.hubspot.com/en/jobs/8354521?gh_jid=8354521) | Nov 4 |
+| ↳ | Graduate Opportunity: Sales & Business Development Representative | Sydney, Australia (remote) | [Apply](https://careers.hubspot.com/en/jobs/8223364?gh_jid=8223364) | Nov 4 |
+| **SOCOTEC UK & Ireland** | Graduate Project Manager | Greater London, United Kingdom | [Apply](https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000159668206) | Nov 4 |
 | **AnyMind Group** | Graduate Trainee, E-commerce & AI (AI-Native Programme 2027) | Petaling Jaya, Malaysia | [Apply](https://anymindgroup.com/career/job/8349251?gh_jid=8349251) | Nov 3 |
 | **Ledcor Industries Inc** | Project Coordinator - Utilities (New Graduate) | <details><summary>4 locations, Canada</summary>Toronto<br>Saskatoon<br>Vancouver<br>Edmonton</details> | [Apply](https://ledcor.wd3.myworkdayjobs.com/ledcor_external/job/edmonton-ab/project-coordinator---utilities--new-graduate-_r31602) | Nov 3 |
 | **Mondelez International** | Commercial & Strategy Graduate Program | Johannesburg, South Africa | [Apply](https://wd3.myworkdaysite.com/recruiting/mdlz/external/job/johannesburg-south-africa/commercial---strategy-graduate-program_r-181321) | Nov 3 |
@@ -476,7 +445,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Accenture** | Strategy & Consulting - Graduate Management Consulting Analyst | Kuala Lumpur, Malaysia | [Apply](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/kuala-lumpur-exchange-106/strategy---consulting---graduate-management-consulting-analyst_14836383) | Oct 15 |
 | **Aon** | Aon Graduate Programme 2027 - Talent Advisory Consulting | Greater London, United Kingdom | [Apply](https://uk-careers-aon.icims.com/jobs/107782/job) | Oct 15 |
 | **Salesforce** | Sales Strategy Graduate | Greater London, United Kingdom | [Apply](https://salesforce.wd12.myworkdayjobs.com/futureforce_newgradroles/job/united-kingdom---london/sales-strategy-graduate_jr362127-2) | Oct 15 |
-| **Bord Gais Energy Ltd** | Business Management Graduate | England, United Kingdom | [Apply](https://centrica.wd3.myworkdayjobs.com/centrica/job/flexible/business-management-graduate_r0090938) | Oct 14 |
+| **Centrica** | Business Management Graduate | England, United Kingdom | [Apply](https://centrica.wd3.myworkdayjobs.com/centrica/job/flexible/business-management-graduate_r0090938) | Oct 14 |
 | ↳ | People Graduate | England, United Kingdom | [Apply](https://centrica.wd3.myworkdayjobs.com/centrica/job/flexible/people-graduate_r0090940) | Oct 14 |
 | **Aon** | Aon Graduate Programme 2027 - Actuarial Consulting - Pensions (London Only) | Greater London, United Kingdom | [Apply](https://uk-careers-aon.icims.com/jobs/108016/job) | Oct 12 |
 | ↳ | Aon Graduate Programme 2027 - Actuarial Consulting - Pensions (Regional Locations) | <details><summary>5 locations, United Kingdom</summary>Leeds<br>St Albans<br>Glasgow<br>Epsom and Ewell<br>Birmingham</details> | [Apply](https://uk-careers-aon.icims.com/jobs/108014/job) | Oct 12 |
@@ -504,13 +473,12 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Accenture** | S&C GN - T&O - Graduate Management Consulting Analyst 2 | Kuala Lumpur, Malaysia | [Apply](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/kuala-lumpur/s-c-gn---t-----graduate-management-consulting-analyst-2_r00332782) | Sep 21 |
 | ↳ | Graduate & Junior Consulting Professionals – Industry & Process Consulting | Stockholm · Gothenburg · Malmö, Sweden | [Apply](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/stockholm/graduate---junior-consulting-professionals---industry---process-consulting_r00358073) | Sep 20 |
 | ↳ | Graduate & Junior Strategy Professionals – Industry & Process Strategy | Stockholm · Gothenburg, Sweden | [Apply](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/stockholm/graduate---junior-strategy-professionals---industry---process-strategy_r00358096-1) | Sep 20 |
-| **WTW** | 2027 Actuarial Insurance Consulting Graduate Programme, Property & Casualty, London/Reigate/Cambridge | <details><summary>4 locations, United Kingdom</summary>City of London<br>Reigate and Banstead<br>Greater London<br>Cambridge</details> | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605385) | Sep 18 |
-| **Accenture** | Young graduate - Banking and Capital Market - as of January 2027 | Brussels, Belgium | [Apply](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/young-graduate---banking-and-capital-market---as-of-january-2027_r00357441) | Sep 17 |
+| ↳ | Young graduate - Banking and Capital Market - as of January 2027 | Brussels, Belgium | [Apply](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/young-graduate---banking-and-capital-market---as-of-january-2027_r00357441) | Sep 17 |
 | **Hewlett Packard Enterprise** | Technical Solutions Consultant Graduate | Auckland, New Zealand | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/auckland-auckland-new-zealand/technical-solutions-consultant-graduate_1213554-1) | Sep 15 |
 | **Anglian Water Services Ltd** | SPA Graduate (Project Manager) | Peterborough, United Kingdom | [Apply](https://awg.wd3.myworkdayjobs.com/aw/job/peterborough/spa-graduate--project-manager-_r39189-5) | Sep 14 |
 | **BDO Canada** | Business Analyst - BizApps - New Grad (January 2027) | Toronto, Canada | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Business-Analyst---BizApps_JR7066) | Sep 14 |
-| **LSEG** | Business Analyst Graduate Programme | Greater London, United Kingdom | [Apply](https://lseg.wd3.myworkdayjobs.com/graduate_careers/job/gbr-london-5-canada-square/business-analyst-graduate-programme-_r0123408-2) | Sep 14 |
-| ↳ | Business Management and Sales Graduate Programme | Greater London, United Kingdom | [Apply](https://lseg.wd3.myworkdayjobs.com/graduate_careers/job/gbr-london-5-canada-square/business-management-and-sales-graduate-programme_r0123406-1) | Sep 14 |
+| **LSEG** | Business Management and Sales Graduate Programme | Greater London, United Kingdom | [Apply](https://lseg.wd3.myworkdayjobs.com/graduate_careers/job/gbr-london-5-canada-square/business-management-and-sales-graduate-programme_r0123406-1) | Sep 14 |
+| ↳ | Business Analyst Graduate Programme | Greater London, United Kingdom | [Apply](https://lseg.wd3.myworkdayjobs.com/graduate_careers/job/gbr-london-5-canada-square/business-analyst-graduate-programme-_r0123408-2) | Sep 13 |
 | **Philips** | Commercial Graduate - Ultrasound | Rushmoor, United Kingdom | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/farnborough/commercial-graduate---ultrasound_585207-1) | Sep 10 |
 | **TikTok** | Business Analyst Graduate (GBS) - 2027 Start | Tokyo, Japan | [Apply](https://lifeattiktok.com/search/7684166411715823925) | Sep 10 |
 | **Barclays** | 2027 Risk Analyst Graduate Programme London | Greater London, United Kingdom | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/canary-wharf-1-churchill-place/xmlname-2027-risk-analyst-graduate-programme-london_jr-0000129101) | Sep 9 |
@@ -522,26 +490,24 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | University Graduate – Business Management South East Asia 100% (f/m/d) | Singapore, Singapore | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/singapore/university-graduate---business-management-south-east-asia-100---f-m-d-_r-19705-2) | Sep 9 |
 | ↳ | University Graduate – Business Management 100% (f/m/d) | Singapore, Singapore | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/singapore/university-graduate---business-management-100---f-m-d-_r-19675-1) | Sep 9 |
 | **Verizon Communications** | Business Systems Graduate - Application Support | Limerick, Ireland (remote) | [Apply](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/limerick-ireland/business-systems-graduate---application-support_r-1100656) | Sep 9 |
-| **ByteDance** | APAC Space Planning and Operation Analyst Graduate (Corporate Real Estate) - 2027 Start | Singapore, Singapore | [Apply](https://joinbytedance.com/search/7682801992372537605) | Sep 7 |
-| **Ledcor Industries Inc** | Project Coordinator (New Graduate) | <details><summary>4 locations, Canada</summary>Toronto<br>Saskatoon<br>Vancouver<br>Edmonton</details> | [Apply](https://ledcor.wd3.myworkdayjobs.com/ledcor_external/job/edmonton-ab/project-coordinator--new-graduate-_r30731) | Sep 7 |
-| **Airbus** | Graduate Fleet Technical Management Business Efficiency Leader | Bengaluru, India | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/bangalore-area/graduate-fleet-technical-management-business-efficiency-leader_jr10428801-1) | Sep 6 |
-| **ByteDance** | Procurement Specialist Graduate (General Procurement) - 2027 Start | Singapore, Singapore | [Apply](https://joinbytedance.com/search/7681626362172541189) | Sep 4 |
-| **AtkinsRéalis** | New Graduate, Project Services Division | Toronto, Canada | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/caontoronto191-the-west-mall/new-graduate--project-services-division_r-162453) | Sep 3 |
 
 ## Sales & Marketing
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
+| **Cigna Group** | Graduate Associate, Marketing | Kowloon, Hong Kong | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/HKGN-348-Kwun-Tong-Road/Graduate-Associate--Marketing_26014947) | Dec 7 |
+| **Oliver Wyman** | Graduate | São Paulo, Brazil · Mexico City, Mexico | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Mexico-City---Paseo/Graduate_R_372555) | Dec 4 |
+| **Vertiv** | Graduate Sales Pricing Analytics Analyst (Bid Management Track) | Selangor, Malaysia | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20283789) | Dec 4 |
+| **Bosch** | Events & Marketing Graduate | Worcester, United Kingdom | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164728789) | Dec 1 |
 | **Third Bridge Group** | Graduate Associate, Client Services - Korean Speaker (2027 Start) | Greater London, United Kingdom (remote) | [Apply](https://job-boards.eu.greenhouse.io/thirdbridge/jobs/5055139101?gh_jid=5055139101) | Nov 30 |
 | **Hewlett Packard Enterprise** | Digital Sales Graduate | Burnley, United Kingdom | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Manchester-Lancashire-United-Kingdom/Digital-Sales-Graduate_1216143) | Nov 26 |
-| **Revolut** | Graduate Growth Marketing Manager (Performance Marketing) | Remote, United Kingdom | [Apply](https://www.revolut.com/en-US/careers/position/graduate-growth-marketing-manager-performance-marketing-f2e6dec9-aefd-4108-9c1c-74fed0e421cb/) | Nov 24 |
 | **Rolls-Royce** | Account Management (Trainee Account Officer) - Graduate Programme | Singapore, Singapore | [Apply](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Seletar-SG-SE/Account-Management--Trainee-Account-Officer----Graduate-Programme_JR6163251) | Nov 23 |
 | **Clorox** | Marketing Graduate Europe (Burt’s Bees) | Greater London, United Kingdom | [Apply](https://wd1.myworkdaysite.com/recruiting/clorox/Clorox/job/Richmond-United-Kingdom/Marketing-Graduate-Europe--Burt-s-Bees-_JR23980) | Nov 19 |
 | **Ralliant** | Graduate Program – Technical Sales Engineer | Cologne, Germany | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10291) | Nov 19 |
-| **Ciena** | Solutions Engineering & Introduction - New Grad | Ottawa, Canada | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118) | Nov 18 |
 | **Hewlett Packard (HP)** | Sales Graduate – Inside Sales Personal Systems | Wallisellen, Switzerland | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Wallisellen-Zurich-Switzerland/Sales-Graduate---Inside-Sales-Personal-Systems_3170791-1) | Nov 18 |
 | **Roche** | Early in Career Graduate Program - Medical Sales - Diagnostics | Jeddah · Riyadh, Saudi Arabia | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Jeddah/Early-in-Career-Graduate-Program---Medical-Sales---Diagnostics_202611-129597) | Nov 18 |
 | **Accenture** | Graduate Sales Analyst - Sales Development Program | Sydney · Melbourne, Australia | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Melbourne-161-Collins-Street-Level-5/Graduate-Sales-Analyst---Sales-Development-Program_R00372802) | Nov 17 |
+| **Ciena** | Solutions Engineering & Introduction - New Grad | Ottawa, Canada | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118) | Nov 17 |
 | **Intact** | Auto Claims Adjuster - Insurance Graduate | <details><summary>4 locations, Canada</summary>Laval<br>Mount Royal<br>Saint-Hyacinthe<br>Quebec</details> | [Apply](https://intactfc.wd3.myworkdayjobs.com/intactfc/job/Qubec-5700-Boul-des-Galeries/Auto-Claims-Adjuster---Insurance-Graduate_R156742) | Nov 17 |
 | **Roche** | Early in Career Graduate Program - Medical Sales (Diabetes Care/POCT) - Diagnostics | Riyadh, Saudi Arabia | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/riyadh/early-in-career-graduate-program---medical-sales--diabetes-care-poct----diagnostics_202611-129260) | Nov 16 |
 | **Procter & Gamble** | Sales Graduate Role 2027 | Harrogate · Leeds, United Kingdom | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/harrogate/sales-graduate-role-2027_r000159969) | Nov 11 |
@@ -549,22 +515,20 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Mondelez International** | Marketing Graduate Program | Johannesburg, South Africa | [Apply](https://wd3.myworkdaysite.com/recruiting/mdlz/external/job/johannesburg-south-africa/marketing-graduate-program_r-181322) | Nov 3 |
 | **TikTok** | Sales Graduate (GBS) - 2027 Start | Greater London, United Kingdom | [Apply](https://lifeattiktok.com/search/7703988304976677125) | Nov 3 |
 | **Dentsu** | Graduate Trainee - ORM | Canterbury, United Kingdom · Mumbai, India | [Apply](https://dentsuaegis.wd3.myworkdayjobs.com/dan_global/job/india---maharashtra--mumbai---andheri-east---the-square---level-8/graduate-trainee---orm_r1133815-1) | Nov 2 |
-| **Ocado Group** | Commercial Solutions Graduate 2027 | Welwyn Hatfield, United Kingdom (remote) | [Apply](https://careers.ocadogroup.com/jobs/details?gh_jid=5008552101&gh_jid=5008552101) | Nov 2 |
 | **Procter & Gamble** | New Graduates 2027: Brand Manager | Sainte-Savine, France | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/istanbul-general-office/new-graduates-2027--brand-manager_r000160876) | Nov 2 |
 | **Hewlett Packard Enterprise** | Pre-Sales Graduate | Burnley, United Kingdom | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/winnersh-berkshire-united-kingdom/pre-sales-graduate_1216735) | Oct 29 |
 | **PMG** | UK Graduate Leadership Programme - Media Marketing Track (July Start) | Greater London, United Kingdom | [Apply](https://job-boards.greenhouse.io/pmg/jobs/8882147002) | Oct 28 |
 | **S&P Global** | Commercial and CX Graduate Associate - Calgary | Christchurch, New Zealand | [Apply](https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/calgary-can/commercial-and-cx-graduate-associate---calgary_332124-1) | Oct 28 |
 | ↳ | Commercial and CX Graduate Associate - Sao Paulo | São Paulo, Brazil | [Apply](https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/sao-paulo-br/commercial-and-cx-graduate-associate---sao-paulo_332121-1) | Oct 28 |
 | **Ericsson** | New Grads 2028 Account Manager in Yokohama | Yokohama, Japan | [Apply](https://jobs.ericsson.com/careers/job/563121777373241) | Oct 27 |
-| **Hewlett Packard Enterprise** | Sales Graduate | <details><summary>5 locations</summary>Wellington, New Zealand<br>Auckland, New Zealand<br>Melbourne, Australia<br>Sydney, Australia<br>Dubai, United Arab Emirates</details> | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/wellington-wellington-new-zealand/sales-graduate_1216653) | Oct 27 |
-| ↳ | Channel Sales Partner - Graduate | England, United Kingdom | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/winnersh-berkshire-united-kingdom/channel-sales-partner---graduate_1216757) | Oct 26 |
+| **Hewlett Packard Enterprise** | Channel Sales Partner - Graduate | England, United Kingdom | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/winnersh-berkshire-united-kingdom/channel-sales-partner---graduate_1216757) | Oct 26 |
+| ↳ | Sales Graduate | <details><summary>5 locations</summary>Wellington, New Zealand<br>Auckland, New Zealand<br>Melbourne, Australia<br>Sydney, Australia<br>Dubai, United Arab Emirates</details> | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/wellington-wellington-new-zealand/sales-graduate_1216653) | Oct 26 |
 | **TikTok** | Agency Partnerships Team Graduate (GBS) - 2027 Start | Greater London, United Kingdom | [Apply](https://lifeattiktok.com/search/7699856822238660869) | Oct 23 |
 | **S&P Global** | Commercial and CX Graduate Associate | Tokyo, Japan | [Apply](https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/tokyo-jp/commercial-and-cx-graduate-associate_332117-2) | Oct 22 |
 | **Sanofi** | Marketing Graduate (Immunology) | Sydney, Australia | [Apply](https://sanofi.wd3.myworkdayjobs.com/sanoficareers/job/barangaroo/marketing-graduate--immunology-_r2875596) | Oct 22 |
 | **Mastercard** | Associate Analyst, Account Management, Launch Graduate Program 2027 - Taipei, Taiwan | Taipei, Taiwan | [Apply](https://mastercard.wd1.myworkdayjobs.com/campus/job/taipei-taiwan/associate-analyst--account-management--launch-graduate-program-2027---taipei--taiwan_r-286365) | Oct 21 |
-| **Honeywell** | Application/Sys Sales Engineer I - Fresh Graduate - Saudi Nationals Only | Saudi Arabia | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160667) | Oct 20 |
 | **Michelin** | Michelin APAC Graduate Program – Marketing and Sales | <details><summary>9 locations</summary>Bangkok, Thailand<br>Muntinlupa, Philippines<br>Tokyo, Japan<br>Uzundere, Turkey<br>Seoul, South Korea<br>Ho Chi Minh City, Vietnam<br>Petaling Jaya, Malaysia<br>Special Capital Region of Jakarta, Indonesia<br>Melbourne, Australia</details> | [Apply](https://michelinhr.wd3.myworkdayjobs.com/michelin/job/bangkok-msg-headquarters/michelin-apac-graduate-program---marketing-and-sales_r-2026039347) | Oct 20 |
-| **Bord Gais Energy Ltd** | Marketing Graduate | England, United Kingdom | [Apply](https://centrica.wd3.myworkdayjobs.com/centrica/job/flexible/marketing-graduate_r0090941-1) | Oct 14 |
+| **Centrica** | Marketing Graduate | England, United Kingdom | [Apply](https://centrica.wd3.myworkdayjobs.com/centrica/job/flexible/marketing-graduate_r0090941-1) | Oct 14 |
 | **Hewlett Packard Enterprise** | Presales Graduate | Dubai, United Arab Emirates | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/dubai-dubai-united-arab-emirates/presales-graduate_1216708) | Oct 13 |
 | ↳ | Technical Sales Graduate | Brisbane · Sydney, Australia | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/sydney-new-south-wales-australia/technical-sales-graduate_1213591-1) | Oct 13 |
 | **Analog Devices** | FY27 Graduate Field Sales Engineer Automotive Sales | Greater London, United Kingdom | [Apply](https://analogdevices.wd1.myworkdayjobs.com/external/job/united-kingdom-hayes/fy27-graduate-field-sales-engineer-automotive-sales_r267153) | Oct 11 |
@@ -577,7 +541,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **JINGDONG** | JD Star Graduate E-Commerce Account Manager | Paris, France · Greater London, United Kingdom · Berlin, Germany | [Apply](https://jd.wd103.myworkdayjobs.com/campus_career_site/job/fra-paris-paris/jd-star-graduate-e-commerce-account-manager_jr103979) | Sep 21 |
 | **TikTok** | Key Account Management Graduate (TikTok Shop Operations) - 2027 Start | Madrid, Spain | [Apply](https://lifeattiktok.com/search/7686906720230476037) | Sep 18 |
 | **Barclays** | Sales, Trading and Structuring Graduate Programme 2027 Zurich | Zurich, Switzerland | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/zurich-beethovenstrasse-19/sales--trading-and-structuring-graduate-programme-2027-zurich_jr-0000132730) | Sep 16 |
-| **TikTok** | Account Manager Graduate (TikTok Shop Operations) - 2027 Start | Milan, Italy · Paris, France | [Apply](https://lifeattiktok.com/search/7686133173978548533) | Sep 16 |
+| **TikTok** | Account Manager Graduate (TikTok Shop Operations) - 2027 Start | Milan, Italy | [Apply](https://lifeattiktok.com/search/7686133173978548533) | Sep 16 |
 | **Mondelez International** | Sales & Marketing Graduate - Taste The Future Program UK | Greater London, United Kingdom | [Apply](https://wd3.myworkdaysite.com/recruiting/mdlz/external/job/uxbridge-united-kingdom/sales---marketing-graduate---taste-the-future-program-uk_r-176906) | Sep 15 |
 | ↳ | Sales Graduate - Taste The Future Program UK | Greater London, United Kingdom | [Apply](https://wd3.myworkdaysite.com/recruiting/mdlz/external/job/uxbridge-united-kingdom/sales-graduate---taste-the-future-program-uk_r-176907) | Sep 15 |
 | **Schneider Electric** | Schneider Graduate Program - Japan | Tokyo, Japan (remote) | [Apply](https://careers-se.icims.com/jobs/103761/job) | Sep 15 |
@@ -591,27 +555,28 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Julius Baer** | University Graduate – Account Manager UHNWI 100% (f/m/d) | Zurich, Switzerland | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/zurich/university-graduate---account-manager-uhnwi-100---f-m-d-_r-19694-2) | Sep 9 |
 | ↳ | University Graduate – Investment Campaigns Specialist 100% (f/m/d) | Singapore, Singapore | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/singapore/university-graduate---investment-campaigns-specialist-100---f-m-d-_r-19717-2) | Sep 9 |
 | ↳ | University Graduate – Asia PB Sales FX & PM 100% (f/m/d) | Hong Kong, China | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/hong-kong/university-graduate---asia-pb-sales-fx---pm-100---f-m-d-_r-19774-1) | Sep 9 |
-| **Third Bridge Group** | Graduate Associate, Client Services - Polish Speaker | Greater London, United Kingdom (remote) | [Apply](https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4971073101?gh_jid=4971073101) | Sep 8 |
-| ↳ | Graduate Associate, Client Services - Italian Speaker (January 2027 Start) | Greater London, United Kingdom (remote) | [Apply](https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4971060101?gh_jid=4971060101) | Sep 8 |
-| ↳ | Graduate Associate, Client Services - Italian Speaker | Greater London, United Kingdom (remote) | [Apply](https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4971064101?gh_jid=4971064101) | Sep 8 |
-| ↳ | Graduate Associate, Client Services - German Speaker | Greater London, United Kingdom (remote) | [Apply](https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4971054101?gh_jid=4971054101) | Sep 8 |
-| ↳ | Graduate Associate, Client Services - French Speaker | Greater London, United Kingdom (remote) | [Apply](https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4971031101?gh_jid=4971031101) | Sep 8 |
-| **TD** | Marketing Graduate Leadership Associate | Toronto, Canada | [Apply](https://td.wd3.myworkdayjobs.com/td_bank_careers/job/toronto-ontario/marketing-graduate-leadership-associate_r_1507153) | Sep 7 |
-| **Barclays** | Sales, Trading and Structuring Graduate Programme 2028 Tokyo | Minato, Japan | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/tokyo-roppongi-hills-mori-tower/sales--trading-and-structuring-graduate-programme-2028-tokyo_jr-0000131136) | Sep 4 |
-| ↳ | Sales, Trading and Structuring Graduate Programme 2027 Frankfurt | Frankfurt am Main, Germany | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/frankfurt-taunus-turm/sales--trading-and-structuring-graduate-programme-2027-frankfurt_jr-0000124745-1) | Sep 3 |
-| ↳ | Sales, Trading and Structuring Graduate Programme 2027 Milan | Milano, Italy | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/the-medelan-building-milan/sales--trading-and-structuring-graduate-programme-2027-milan_jr-0000124736) | Sep 3 |
-| ↳ | Sales, Trading and Structuring Graduate Programme 2027 Paris | Paris, France | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/paris-52-avenue-hoche/sales--trading-and-structuring-graduate-programme-2027-paris_jr-0000124751) | Sep 3 |
-| **TikTok** | Scaled Client Solutions Program Graduate (GBS) - 2027 Start | Greater London, United Kingdom | [Apply](https://lifeattiktok.com/search/7681323077355620661) | Sep 3 |
-| **Blenheim Chalcot** | Graduate - Babyzone | Greater London, United Kingdom | [Apply](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8172857) | Sep 2 |
-| **Ericsson** | 2027 New Graduates - Account Management Trainee - Technical Background Required | Dongcheng District, China | [Apply](https://jobs.ericsson.com/careers/job/563121777144302) | Sep 2 |
-| **TikTok** | Agency Partner Manager Graduate (Scaled Growth) - 2027 Start | São Paulo, Brazil | [Apply](https://lifeattiktok.com/search/7681058646096562485) | Sep 2 |
-| ↳ | Procurement Specialist Graduate (Marketing Procurement) - 2027 Start | Greater London, United Kingdom | [Apply](https://lifeattiktok.com/search/7680971501874612485) | Sep 2 |
-| **Finning** | Sales Graduate | Cannock Chase, United Kingdom | [Apply](https://finning.wd3.myworkdayjobs.com/external/job/cannock-gb/sales-graduate_r-2026-2623-1) | Jul 31 |
 
 ## Operations & Customer Success
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
+| **Bosch** | Supply Chain Management Graduate (12-24 Months) | Glenrothes, United Kingdom | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165716229) | Dec 7 |
+| **Cigna Group** | Graduate Associate, Client Management | Kowloon, Hong Kong | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/HKGN-348-Kwun-Tong-Road/Graduate-Associate--Client-Management_26014948) | Dec 7 |
+| **AstraZeneca** | Operations Global Graduate Associates Programme | Södertälje, Sweden (remote) | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Sweden---Grtuna/Operations-Global-Graduate-Associates-Programme_R-265457) | Dec 6 |
+| ↳ | LUMINI Operations Graduate Programme | Södertälje, Sweden | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Sweden---Grtuna/LUMINI-Operations-Graduate-Programme_R-265829) | Dec 6 |
+| **Bosch** | Planner - Customer Order (Fresh Graduate) | George Town, Malaysia | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165670629) | Dec 6 |
+| ↳ | Planner - Material & Production Planning (Fresh Graduate) | George Town, Malaysia | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165670709) | Dec 6 |
+| **Susquehanna International Group** | Graduate Trading Operations Analyst: 2028 | Sydney, Australia | [Apply](https://careers-sig.icims.com/jobs/15413/job) | Dec 6 |
+| **BP** | Graduate- Technology- Procurement- Trinidad | Port of Spain, Trinidad and Tobago | [Apply](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Trinidad-and-Tobago---Port-Of-Spain/Graduate--Technology--Procurement--Trinidad_RQ118675) | Dec 3 |
+| **Dematic** | Graduate Controls Support Engineer | City of Brisbane, Australia | [Apply](https://kiongroup.wd3.myworkdayjobs.com/KION_SCS/job/Acacia-Ridge-QLD-Australia/Graduate-Controls-Support-Engineer_JR-0099879) | Dec 3 |
+| **KION Group** | Graduate Controls Support Engineer | City of Brisbane, Australia | [Apply](https://kiongroup.wd3.myworkdayjobs.com/KIONGroup/job/Acacia-Ridge-QLD-Australia/Graduate-Controls-Support-Engineer_JR-0099879-1) | Dec 3 |
+| **Susquehanna International Group** | Trading Operations Analyst Graduate: 2027 | Dublin, Ireland | [Apply](https://careers-sig.icims.com/jobs/13928/job) | Dec 3 |
+| **Amazon** | 2027 Graduate Area/Shift Manager | Dubai, United Arab Emirates | [Apply](https://www.amazon.jobs/en/jobs/10617537) | Dec 1 |
+| ↳ | 2027 Graduate Area Manager, (KSA National) | Riyadh, Saudi Arabia | [Apply](https://www.amazon.jobs/en/jobs/10617539) | Dec 1 |
+| ↳ | 2027 Graduate Area Manager | Cairo, Egypt | [Apply](https://www.amazon.jobs/en/jobs/10617540) | Dec 1 |
+| **Ericsson** | MA Demand Manager \| Early Career Program | Stockholm, Sweden | [Apply](https://jobs.ericsson.com/careers/job/563121777488649) | Dec 1 |
+| **Johnson Controls** | Graduate Engineer | Sydney, Australia | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Sydney-New-South-Wales-Australia/Graduate-Engineer_WD30286713) | Dec 1 |
+| **TikTok** | Monetization Strategy & Operations Associate - Graduate (GBS) - 2027 Start | Tokyo, Japan | [Apply](https://lifeattiktok.com/search/7713875288687397125) | Nov 30 |
 | **NXP Semiconductors** | \<New Graduate Hiring\> Operational Shifting Assistant Engineer | Kaohsiung, Taiwan | [Apply](https://nxp.myworkdayjobs.com/careers/job/Kaohsiung/XMLNAME--New-Graduate-Hiring--Operational-Shifting-Assistant-Engineer_R-10067834-1) | Nov 29 |
 | **Amazon** | Graduate Area/Shift Manager - Novara, Fulfillment Center | Novara, Italy | [Apply](https://www.amazon.jobs/en/jobs/10615958) | Nov 27 |
 | **Glaxosmithkline Plc** | Production Graduate Programme, Pakistan, 2027 | Karachi Division, Pakistan | [Apply](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Pakistan---Sindh---Karachi/Production-Graduate-Programme--Pakistan--2027_451610-1) | Nov 27 |
@@ -636,15 +601,15 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **TikTok** | EMEA Partner Operations Manager - Graduate (TikTok AI Data Service and Operations) - 2027 Start | Dublin, Ireland | [Apply](https://lifeattiktok.com/search/7706187982816594181) | Nov 9 |
 | **Bosch** | Customer Service Associate (Roadside Assistance) - Level 1 I Open for Fresh Graduate I Urgent Hiring! | Cebu, Philippines | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000160527929) | Nov 8 |
 | **KBR** | Procurement Graduate 2027 | Mole Valley, United Kingdom | [Apply](https://kbr.wd5.myworkdayjobs.com/kbr_careers/job/leatherhead-surrey-united-kingdom/procurement-graduate-2027_r2131271) | Nov 6 |
-| **Sanofi** | Engineering Graduate | Waterford, Ireland | [Apply](https://sanofi.wd3.myworkdayjobs.com/sanoficareers/job/waterford/engineering-graduate_r2877822) | Nov 6 |
-| ↳ | Automation Graduate | Waterford, Ireland | [Apply](https://sanofi.wd3.myworkdayjobs.com/sanoficareers/job/waterford/automation-graduate_r2877816) | Nov 6 |
 | **Johnson & Johnson** | 2027 Graduate Process Engineer | Limerick, Ireland | [Apply](https://jj.wd5.myworkdayjobs.com/jj/job/limerick-ireland/xmlname-2027-graduate-process-engineer_r-105577) | Nov 5 |
+| **Sanofi** | Automation Graduate | Waterford, Ireland | [Apply](https://sanofi.wd3.myworkdayjobs.com/sanoficareers/job/waterford/automation-graduate_r2877816) | Nov 5 |
+| ↳ | Engineering Graduate | Waterford, Ireland | [Apply](https://sanofi.wd3.myworkdayjobs.com/sanoficareers/job/waterford/engineering-graduate_r2877822) | Nov 5 |
 | **Hewlett Packard Enterprise** | Customer Service - Recent Graduates | Tlaquepaque, Mexico | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/tlaquepaque-jalisco-mexico/customer-service---recent-graduates_1217281) | Nov 3 |
 | **Procter & Gamble** | New Graduates 2027: Supply Chain Manager | Sainte-Savine, France | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/istanbul-general-office/new-graduates-2027--supply-chain-manager_r000160887) | Nov 2 |
-| **Aon** | Aon Graduate Programme - Captive & Insurance Management | St Peter Port, Guernsey | [Apply](https://uk-careers-aon.icims.com/jobs/95634/job) | Oct 30 |
 | **Bosch** | Graduate Specialist Program - Logistics / Supply Chain | Birmingham, United Kingdom | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000158719529) | Oct 30 |
 | **GE Healthcare** | Graduate Engineering Trainee | Bengaluru, India | [Apply](https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/ind36-01-bengaluru-kalyani-platina-magnolia/graduate-engineering-trainee_r4046068-1) | Oct 30 |
 | **Cohesity** | Technical Support Engineer - Graduate | Cork, Ireland | [Apply](https://cohesity.wd5.myworkdayjobs.com/cohesity_careers/job/cork---ireland-office/technical-support-engineer---graduate_r05074) | Oct 28 |
+| **GHD** | Community Liaison Field Ambassador Graduate | <details><summary>4 locations, Canada</summary>Mississauga<br>Toronto<br>Whitby<br>Markham</details> | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29265) | Oct 28 |
 | **TikTok** | AMS Partner Operations Manager Graduate (Live & Monetization, Trust And Safety Operations) - 2027 Start | São Paulo, Brazil | [Apply](https://lifeattiktok.com/search/7701769789477783813) | Oct 28 |
 | **Air Liquide** | Operations Control Fresh Graduate | Cairo, Egypt | [Apply](https://airliquidehr.wd3.myworkdayjobs.com/airliquideexternalcareer/job/egypt-cairo/operations-control-fresh-graduate_r10101586) | Oct 27 |
 | **Amazon** | Graduate Area/Shift Manager - Abruzzo | San Giovanni Teatino · San Salvo, Italy | [Apply](https://www.amazon.jobs/en/jobs/10589852) | Oct 27 |
@@ -654,7 +619,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | Graduate Area/Shift Manager - Torino | <details><summary>4 locations, Italy</summary>Turin<br>Liguria<br>Grugliasco<br>Torrazza Piemonte</details> | [Apply](https://www.amazon.jobs/en/jobs/10589837) | Oct 27 |
 | **TikTok** | Quality & Training Analyst Graduate (Video Safety Operations) - 2027 Start | Kuala Lumpur, Malaysia · Singapore, Singapore | [Apply](https://lifeattiktok.com/search/7700903063150659845) | Oct 26 |
 | **Castleton Commodities International** | EU Power & Gas Scheduler (Recent Graduate Opportunity) | Greater London, United Kingdom | [Apply](https://osv-cci.wd1.myworkdayjobs.com/ccicareers/job/london-uk/eu-power---gas-scheduler_r1406-1) | Oct 23 |
-| **Amazon** | Graduate Area Manager | Abu Dhabi, United Arab Emirates | [Apply](https://www.amazon.jobs/en/jobs/10586108) | Oct 22 |
 | **Barclays** | Private Bank and Wealth Management Graduate Programme 2027 Jersey | St Helier, Jersey | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/jersey-5-6-esplanade/private-bank-and-wealth-management-graduate-programme-2027-jersey_jr-0000125604) | Oct 22 |
 | **Finning** | Graduate - Service Operations | Dublin, Ireland | [Apply](https://finning.wd3.myworkdayjobs.com/external/job/dublin-ie/graduate---service-operations_r-2026-4488) | Oct 22 |
 | **Northern Trust** | Graduate \| Custody Client Service Representative | Limerick, Ireland | [Apply](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/limerick-ireland/graduate---custody-client-service-representative_r162381) | Oct 22 |
@@ -672,7 +636,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Unisys** | German‑Speaking Junior L1 Support Specialist (Graduate / Freshly Graduated) | Budapest, Hungary | [Apply](https://unisys.wd5.myworkdayjobs.com/external/job/budapest-hungary/german-speaking-junior-l1-support-specialist--graduate---freshly-graduated-_req572997) | Oct 7 |
 | **Barclays** | 2027 Operations Analyst Graduate Programme Glasgow | Glasgow, United Kingdom | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/glasgow-campus/xmlname-2027-operations-analyst-graduate-programme-glasgow_jr-0000129097-1) | Oct 6 |
 | ↳ | 2027 Operations Analyst Graduate Programme Knutsford | Knutsford, United Kingdom | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/knutsford-radbroke-hall/xmlname-2027-operations-analyst-graduate-programme-knutsford_jr-0000129104-1) | Oct 6 |
-| **Susquehanna International Group** | Trading Operations Analyst Graduate: 2027 | Dublin, Ireland | [Apply](https://careers-sig.icims.com/jobs/11442/job) | Oct 6 |
 | **Airbus** | AGGP2027 – Graduate Commercial Operations Specialist | Helsinki, Finland | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/singapore-area/aggp2027---graduate-commercial-operations-specialist_jr10447172) | Oct 4 |
 | **Amazon** | Graduate Area Manager - Bielany Wroclawskie | Kobierzyce, Poland | [Apply](https://www.amazon.jobs/en/jobs/10561566) | Oct 2 |
 | ↳ | Graduate Area Manager - Dobromierz | Dobromierz, Poland | [Apply](https://www.amazon.jobs/en/jobs/10561568) | Oct 2 |
@@ -687,10 +650,8 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | Graduate Area Manager - Szczecin | West Pomeranian Voivodeship, Poland | [Apply](https://www.amazon.jobs/en/jobs/10561569) | Oct 2 |
 | **Maersk** | Graduate Programme UK&I 2027 | Liverpool, United Kingdom | [Apply](https://maersk.wd3.myworkdayjobs.com/maersk_careers/job/gblpl04---liverpool---12th-floor-the-plaza/graduate-programme-uk-i-2027_r199186-1) | Oct 1 |
 | **Sanofi** | Supply Chain Graduate | Sydney · Melbourne, Australia | [Apply](https://sanofi.wd3.myworkdayjobs.com/sanoficareers/job/barangaroo/supply-chain-graduate_r2872225) | Oct 1 |
-| **Renault** | Graduate Program End-to-End Supply Chain | Guyancourt, France | [Apply](https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/guyancourt/graduate-program-end-to-end-supply-chain_jobreq_50279391) | Sep 30 |
 | **Boston Scientific** | Customer Support Graduate | Madrid, Spain | [Apply](https://bostonscientific.eightfold.ai/careers/job/563602813683805) | Sep 29 |
 | **Glaxosmithkline Plc** | Manufacturing Operations Graduate Programme, Belgium, 2027 | Wavre, Belgium | [Apply](https://gsk.wd5.myworkdayjobs.com/gskcareers/job/belgium-wavre/manufacturing-operations-graduate-programme--belgium--2027_448582) | Sep 29 |
-| **Renault** | Business Support Graduate | Dublin, Ireland | [Apply](https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/dublin/business-support-graduate_jobreq_50281588) | Sep 29 |
 | **Manulife Financial** | Graduate Recruitment Opportunities (GRO) - Operations | Toronto, Canada | [Apply](https://manulife.wd3.myworkdayjobs.com/mfcjh_adminjobs/job/toronto-ontario/graduate-recruitment-opportunities--gro-----operations_jr26081153) | Sep 28 |
 | **Amazon** | Graduate Area/Shift Manager Parma | Parma, Italy | [Apply](https://www.amazon.jobs/en/jobs/10559687) | Sep 24 |
 | **Viridien** | IT Support (Graduate - Hardware Team) | Mid Sussex, United Kingdom | [Apply](https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/haywards-heath-united-kingdom/it-support--graduate---hardware-team-_jr101497-1) | Sep 24 |
@@ -708,21 +669,17 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Verizon Communications** | Business Systems Graduate - SAP Application Support | Limerick, Ireland (remote) | [Apply](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/limerick-ireland/business-systems-graduate---sap-application-support_r-1100627) | Sep 9 |
 | **Amazon** | Graduate Area/Shift Manager - Alessandria | Alessandria, Italy | [Apply](https://www.amazon.jobs/en/jobs/10532548) | Sep 8 |
 | ↳ | Graduate Area/Shift Manager - Vercelli, Fulfillment Center | Vercelli, Italy | [Apply](https://www.amazon.jobs/en/jobs/10532551) | Sep 8 |
-| **Barclays** | Investment Banking Graduate Programme 2028 Tokyo | Minato, Japan | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/tokyo-roppongi-hills-mori-tower/investment-banking-graduate-programme-2028-tokyo_jr-0000131133) | Sep 4 |
-| **Maersk** | Pathways Of The Future Graduate Program | Budapest, Hungary · Prague, Czechia | [Apply](https://maersk.wd3.myworkdayjobs.com/maersk_careers/job/hu---budapest/pathways-of-the-future-graduate-program_r195892) | Sep 4 |
-| **AstraZeneca** | Global Operations Graduate Associate | Wuxi City, China (remote) | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/careers/job/china---wuxi/global-operations-graduate-associate_r-259387) | Sep 3 |
-| **Barclays** | Banking Graduate Programme 2027 Milan | Milano, Italy | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/the-medelan-building-milan/banking-graduate-programme-2027-milan_jr-0000124934) | Sep 3 |
-| **TikTok** | Scaled Client Solutions Specialist Graduate (GBS) - 2027 Start | Greater London, United Kingdom | [Apply](https://lifeattiktok.com/search/7681315742148118789) | Sep 3 |
-| **Barclays** | Banking Graduate Programme 2027 Frankfurt | Frankfurt am Main, Germany | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/frankfurt-taunus-turm/banking-graduate-programme-2027-frankfurt_jr-0000124547) | Sep 2 |
-| **Hewlett Packard Enterprise** | Customer Solution Center Graduate | Sydney, Australia | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/sydney-new-south-wales-australia/customer-solution-center-graduate_1213541-1) | Sep 2 |
 
 ## HR & Legal
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
+| **TD** | Early Talent Recruiter Graduate Leadership Program | Toronto, Canada | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Early-Talent-Recruiter-Graduate-Leadership-Program_R_1525360-1) | Dec 2 |
+| ↳ | Early Talent Program Manager Graduate Leadership Program | Toronto, Canada | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Early-Talent-Program-Manager-Graduate-Leadership-Program_R_1525372-1) | Dec 2 |
+| **Merck** | Graduate - Legal and Compliance | Midrand, South Africa | [Apply](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/ZAF---Gauteng---Midrand/Graduate---Legal-and-Compliance_R429783) | Dec 1 |
 | **JINGDONG** | HRBP Associate - 2027 JD STAR Graduate Programme | Hong Kong, China | [Apply](https://jd.wd103.myworkdayjobs.com/Campus_Career_Site/job/Hong-Kong-SAR/HRBP-Associate---2027-JD-STAR-Graduate-Programme_JR104794) | Nov 26 |
 | ↳ | COE Associate - 2027 JD STAR Graduate Programme | Hong Kong, China | [Apply](https://jd.wd103.myworkdayjobs.com/Campus_Career_Site/job/Hong-Kong-SAR/COE-Associate---2027-JD-STAR-Graduate-Programme_JR104795) | Nov 26 |
-| **PricewaterhouseCoopers (PwC)** | Corporate Tax Compliance Graduate | Kilkenny, Ireland | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Kilkenny/Corporate-Tax-Compliance-Graduate_775144WD) | Nov 20 |
+| **PricewaterhouseCoopers (PwC)** | Corporate Tax Compliance Graduate | Kilkenny, Ireland | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Kilkenny/Corporate-Tax-Compliance-Graduate_775144WD) | Nov 19 |
 | **Acciona** | Environment & Sustainability graduate - Graduate Program 2027 | Auckland, New Zealand | [Apply](https://acciona.wd3.myworkdayjobs.com/ACCIONA_Employment_Channel/job/Auckland/Environment---Sustainability-graduate---Graduate-Program-2027_20104610) | Nov 18 |
 | ↳ | Health & Safety graduate - Graduate Program 2027 | Auckland, New Zealand | [Apply](https://acciona.wd3.myworkdayjobs.com/ACCIONA_Employment_Channel/job/Auckland/Health---Safety-graduate---Graduate-Program-2027_20104607) | Nov 18 |
 | **TELSTRA CORPORATION LIMITED** | First Nations Legal Graduate (Identified Role) | Sydney, Australia | [Apply](https://telstra.wd3.myworkdayjobs.com/telstra_careers/job/sydney/first-nations-legal-graduate--identified-role-_jr-10177524-1) | Nov 12 |
@@ -740,29 +697,26 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Vancouver Coastal Health** | Physiotherapist - New Graduates | Vancouver, Canada | [Apply](https://careers-vch.icims.com/jobs/155502/job) | Oct 6 |
 | **LSEG** | Business Graduate Associate (HR) | Bengaluru, India | [Apply](https://lseg.wd3.myworkdayjobs.com/graduate_careers/job/ind-blr-divyasree-technopolis/business-graduate-associate--hr-_r0123692) | Sep 23 |
 | **Anglian Water Services Ltd** | HR Graduate | Peterborough, United Kingdom | [Apply](https://awg.wd3.myworkdayjobs.com/aw/job/thorpe-wood-house/hr-graduate_r39178-7) | Sep 14 |
-| **Barclays** | 2027 Human Resources Analyst Graduate Programme London | Greater London, United Kingdom | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/canary-wharf-1-churchill-place/xmlname-2027-human-resources-analyst-graduate-programme-london_jr-0000129206) | Sep 9 |
-| ↳ | 2027 Human Resources Analyst Graduate Programme Glasgow | Glasgow, United Kingdom | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/glasgow-campus/xmlname-2027-human-resources-analyst-graduate-programme-glasgow_jr-0000129195) | Sep 9 |
+| **Barclays** | 2027 Human Resources Analyst Graduate Programme Glasgow | Glasgow, United Kingdom | [Apply](https://barclays.wd3.myworkdayjobs.com/external_career_site_barclays/job/glasgow-campus/xmlname-2027-human-resources-analyst-graduate-programme-glasgow_jr-0000129195) | Sep 9 |
 | **Julius Baer** | University Graduate – Compliance Focus Track 100% (f/m/d) | Greater London, United Kingdom | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/london/university-graduate---compliance-focus-track-100---f-m-d-_r-19716-1) | Sep 9 |
 | ↳ | University Graduate – Legal Graduate 100% (f/m/d) | Hong Kong, China | [Apply](https://juliusbaer.wd3.myworkdayjobs.com/external/job/hong-kong/university-graduate---legal-graduate-100---f-m-d-_r-19742-2) | Sep 9 |
-| **Acciona** | Learning & Development graduate - Graduate Program 2027 | Brisbane, Australia | [Apply](https://acciona.wd3.myworkdayjobs.com/acciona_employment_channel/job/brisbane/learning---development-graduate---graduate-program-2027_20101646) | Sep 6 |
-| ↳ | Human Resources graduate - Graduate Program 2027 | Adelaide · Brisbane · Sydney, Australia | [Apply](https://acciona.wd3.myworkdayjobs.com/acciona_employment_channel/job/brisbane/human-resources-graduate---graduate-program-2027_20101516) | Sep 2 |
-| ↳ | Commercial & Contracts graduate - Graduate Program 2027 | Sydney · Adelaide, Australia | [Apply](https://acciona.wd3.myworkdayjobs.com/acciona_employment_channel/job/sydney/commercial---contracts-graduate---graduate-program-2027_20101510) | Sep 2 |
-| ↳ | Communications & Stakeholder Management graduate - Graduate Program 2027 | Brisbane · Perth, Australia | [Apply](https://acciona.wd3.myworkdayjobs.com/acciona_employment_channel/job/brisbane/communications---stakeholder-management-graduate---graduate-program-2027_20101511) | Sep 2 |
 
 ## Mechanical & Aerospace Engineering
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
+| **Copeland** | Accelerate Engineering Graduate Program – Manufacturing Engineering | Mikulov, Czechia | [Apply](https://copeland.wd5.myworkdayjobs.com/Copeland_External_Careers_Page/job/Mikulov-Czechia/Accelerate-Engineering-Graduate-Program---Manufacturing-Engineering_JR120007) | Dec 7 |
+| **GE Healthcare** | Graduate Engineer Trainee | Bengaluru, India | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Bengaluru/Graduate-Engineer-Trainee_R4050262-1) | Dec 3 |
+| **Aon** | Risk Engineering Graduate | Dublin, Ireland | [Apply](https://ireland-careers-aon.icims.com/jobs/114710/job) | Dec 1 |
 | **Hewlett Packard Enterprise** | R&D Graduate (Power Electronics) | Singapore, Singapore | [Apply](https://hpe.wd5.myworkdayjobs.com/ACJobSite/job/Singapore-Central-Singapore-Singapore/R-D-Graduate--Power-Electronics-_1213609) | Nov 29 |
-| **GE Healthcare** | Graduate Engineer Trainee | Bengaluru, India | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Bengaluru/Graduate-Engineer-Trainee_R4049756-1) | Nov 27 |
 | **Glaxosmithkline Plc** | Engineering Graduate Programme, Pakistan, 2027 | Karachi Division, Pakistan | [Apply](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Pakistan---Sindh---Karachi/Engineering-Graduate-Programme--Pakistan--2027_451605-1) | Nov 27 |
 | **Applied Materials** | Customer Engineer - New College Graduate | Singapore, Singapore | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Customer-Engineer---New-College-Graduate_R2634697) | Nov 25 |
 | **L3Harris Technologies** | Graduate Engineer (September 2027) | Brighton, United Kingdom | [Apply](https://jobs.l3harris.com/job/Brighton-Graduate-Engineer-%28September-2027%29-ESX-BN1-9HU/1453771300/) | Nov 25 |
-| **AtkinsRéalis** | New Graduate, Environment | Toronto · Edmonton · Whitehorse, Canada | [Apply](https://slihrms.wd3.myworkdayjobs.com/Careers/job/CABCFort-St-John10012-97th-Avenue/New-Graduate--Environment-Division_R-162347) | Nov 23 |
+| **AtkinsRéalis** | New Graduate, Environment | Toronto · Edmonton · Whitehorse, Canada | [Apply](https://slihrms.wd3.myworkdayjobs.com/Careers/job/CABCFort-St-John10012-97th-Avenue/New-Graduate--Environment-Division_R-162347) | Nov 22 |
 | **Ericsson** | New Grad-Mechanical Design-Material | Dongcheng District, China | [Apply](https://jobs.ericsson.com/careers/job/563121777171640) | Nov 22 |
-| **Ocado Group** | Hardware Engineering Graduate - Robotics & Automation 2027 | Welwyn Hatfield, United Kingdom (remote) | [Apply](https://careers.ocadogroup.com/jobs/details?gh_jid=5036245101&gh_jid=5036245101) | Nov 18 |
 | **GE Healthcare** | Graduate Engineer | Cork, Ireland | [Apply](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Cork/Graduate-Engineer_R4049647-1) | Nov 17 |
 | **Dematic** | Graduate Quality Engineer | Sydney, Australia | [Apply](https://kiongroup.wd3.myworkdayjobs.com/KION_SCS/job/Belrose-NSW-Australia/Graduate-Quality-Engineer_JR-0093948) | Nov 16 |
+| **GHD** | Graduate Mechanical Engineer | Chester, United Kingdom | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28601) | Nov 16 |
 | **KION Group** | Graduate Quality Engineer | Sydney, Australia | [Apply](https://kiongroup.wd3.myworkdayjobs.com/KIONGroup/job/Belrose-NSW-Australia/Graduate-Quality-Engineer_JR-0093948-1) | Nov 16 |
 | **Motorola Solutions** | Mechanical Engineer (Fresh Graduate) | Penang, Malaysia | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/penang-malaysia/mechanical-engineer---global-product-organization--video_r69974) | Nov 11 |
 | **nVent** | Graduate Engineer Trainee – Warehouse | Bengaluru, India | [Apply](https://nvent.wd5.myworkdayjobs.com/nvent/job/bangalore-in/graduate-engineer-trainee---warehouse_r24247) | Nov 9 |
@@ -777,7 +731,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Intel** | Graduate Talent (CPU-SoC Silicon Design) | Kedah · Penang, Malaysia | [Apply](https://intel.wd1.myworkdayjobs.com/external/job/malaysia-penang/graduate-talent--cpu-soc-silicon-design-_jr0288824) | Nov 2 |
 | **Johnson & Johnson** | Graduate Trainee Engineer | Blackpool, United Kingdom | [Apply](https://jj.wd5.myworkdayjobs.com/jj/job/blackpool-lancashire-united-kingdom/graduate-trainee-engineer_r-106669) | Oct 29 |
 | **NVIDIA** | Circuit Design Methodology, CAD Engineer- New College Graduate 2027 | Shanghai, China | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/china-shanghai/circuit-design-methodology--cad-engineer---new-college-graduate-2027_jr2028663) | Oct 28 |
-| **WSP** | Graduate Engineer - Mechanical (Dry Utilities) \_Emirati National | Abu Dhabi · Sharjah, United Arab Emirates | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/90110) | Oct 28 |
 | **BP** | Graduate - Subsea Construction Engineering - Indonesia | Special Capital Region of Jakarta, Indonesia | [Apply](https://bpinternational.wd3.myworkdayjobs.com/bpearlycareers/job/indonesia---jakarta/graduate---subsea-construction-engineering---indonesia_rq117652) | Oct 27 |
 | **MBDA** | Hardware in the Loop Engineer - Graduate Programme 2027 | Stevenage, United Kingdom | [Apply](https://mbda.wd3.myworkdayjobs.com/mbda-uk/job/stevenage/hardware-in-the-loop-engineer---graduate-programme-2027_r37400) | Oct 21 |
 | ↳ | Mechanical and Climatic Engineer - Graduate Programme 2027 | Stevenage, United Kingdom | [Apply](https://mbda.wd3.myworkdayjobs.com/mbda-uk/job/stevenage/mechanical-and-climatic-engineer---graduate-programme-2026_r37353) | Oct 21 |
@@ -787,25 +740,23 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | Graduate Mechanical Engineer | Basildon · City of Edinburgh · Newcastle upon Tyne, United Kingdom (remote) | [Apply](https://leonardocompany.wd3.myworkdayjobs.com/leonardocareersite/job/gb---basildon/graduate-mechanical-engineer_r0034234) | Oct 17 |
 | ↳ | Graduate Engineer - Stress and Thermal Analyst | Basildon, United Kingdom (remote) | [Apply](https://leonardocompany.wd3.myworkdayjobs.com/leonardocareersite/job/gb---basildon/graduate-engineer---stress-and-thermal-analyst_r0034236) | Oct 17 |
 | **Acciona** | Graduate Engineer, Piling | Brisbane, Australia | [Apply](https://acciona.wd3.myworkdayjobs.com/acciona_employment_channel/job/brisbane/graduate-engineer--piling_20101377-1) | Oct 14 |
-| **BP** | Graduate - Mechanical and Process Engineering - Indonesia | Special Capital Region of Jakarta, Indonesia | [Apply](https://bpinternational.wd3.myworkdayjobs.com/bpearlycareers/job/indonesia---jakarta/graduate---mechanical-and-process-engineering---indonesia_rq117046) | Oct 13 |
+| **BP** | Graduate - Mechanical and Process Engineering - Indonesia | Special Capital Region of Jakarta, Indonesia | [Apply](https://bpinternational.wd3.myworkdayjobs.com/bpearlycareers/job/indonesia---jakarta/graduate---mechanical-and-process-engineering---indonesia_rq117046) | Oct 12 |
 | **Thales** | 2027 Mechanical Engineering Graduate | Belfast, United Kingdom | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/belfast/xmlname-2027-mechanical-engineering-graduate_r0337785) | Oct 4 |
 | ↳ | 2027 Graduate Supportability Engineer | Stockport, United Kingdom | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/cheadle/xmlname-2027-graduate-supportability-engineer_r0337810) | Oct 4 |
-| **NXP Semiconductors** | \<New Graduate Hiring\> Manufacturing Test Engineer (System & Hardware) | Kaohsiung, Taiwan | [Apply](https://nxp.myworkdayjobs.com/careers/job/Kaohsiung/XMLNAME--New-Graduate-Hiring--Manufacturing-Test-Engineer_R-10065722) | Sep 30 |
 | **Glaxosmithkline Plc** | Engineering Multidiscipline Graduate Programme, Belgium, 2027 | Wavre, Belgium | [Apply](https://gsk.wd5.myworkdayjobs.com/gskcareers/job/belgium-wavre/engineering-multidiscipline-graduate-programme--belgium--2027-_448576) | Sep 29 |
 | ↳ | Engineering Multidiscipline Graduate Programme, Italy, 2027 | Russia | [Apply](https://gsk.wd5.myworkdayjobs.com/gskcareers/job/italy---rosia/engineering-multidiscipline-graduate-programme--italy--2027_448606) | Sep 29 |
 | ↳ | Engineering Multidiscipline Graduate Programme, Spain, 2027 | Castile and León, Spain | [Apply](https://gsk.wd5.myworkdayjobs.com/gskcareers/job/gsk-aranda-de-duero-burgos/engineering-multidiscipline-graduate-programme--spain--2027-_448589) | Sep 29 |
+| **NXP Semiconductors** | \<New Graduate Hiring\> Manufacturing Test Engineer (System & Hardware) | Kaohsiung, Taiwan | [Apply](https://nxp.myworkdayjobs.com/careers/job/Kaohsiung/XMLNAME--New-Graduate-Hiring--Manufacturing-Test-Engineer_R-10065722) | Sep 29 |
 | **Motorola Solutions** | PCB Design Engineer (Fresh Graduate) | Penang, Malaysia | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/penang-malaysia/pcb-design-engineer--fresh-graduate-_r68750-1) | Sep 24 |
 | **MBDA** | Calibration and Maintenance Engineer - Graduate Programme 2027 | Bolton · Stevenage, United Kingdom | [Apply](https://mbda.wd3.myworkdayjobs.com/mbda-uk/job/stevenage/calibration-and-maintenance-engineer---graduate-programme-2027_r39037) | Sep 22 |
 | **Jabil** | Graduate Trainee Program Molding Technician | Osijek, Croatia | [Apply](https://jabil.wd5.myworkdayjobs.com/jabil_careers/job/osijek/apprentice-molding-technician_j2463919) | Sep 21 |
 | **Bosch** | Graduate Placement (12-24 Months) - Advanced Engineering Graduate | Birmingham, United Kingdom | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000149406442) | Sep 14 |
-| **AtkinsRéalis** | New Graduate, Environment Division | <details><summary>4 locations, Canada</summary>Calgary<br>Toronto<br>Whitehorse<br>Edmonton</details> | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/caabcalgary2200---144-4th-avenue-sw/new-graduate--environment-division_r-162347) | Sep 3 |
-| ↳ | New Graduate, Mechanical & Electrical Division | Calgary · Bedford · Toronto, Canada | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/caontoronto191-the-west-mall/new-graduate--mechanical---electrical-division_r-162196) | Sep 3 |
-| **KLA** | Manufacturing Design Engineering Graduate | Newport, United Kingdom | [Apply](https://kla.wd1.myworkdayjobs.com/search/job/newport-united-kingdom/manufacturing-design-engineering-graduate_2640634) | Sep 3 |
 
 ## Electrical & Hardware Engineering
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
+| **Motorola Solutions** | Electrical /Electronics Engineer (Fresh Graduate) | Penang, Malaysia | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Penang-Malaysia/Electrical--Electronics-Engineer---Fresh-Graduate-_R71375-1) | Dec 3 |
 | **Texas Instruments** | Test Engineer (Fresh Graduate/ 1 year experience) - Degree Electronics & Electrical Only (KL) | Kuala Lumpur, Malaysia | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018226) | Nov 30 |
 | **Ciena** | Electro-optics Hardware Designer - New Grad | Ottawa, Canada | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Electro-optics-Hardware-Designer---New-Grad_R032190) | Nov 26 |
 | **Motorola Solutions** | Electrical Engineer (Fresh Graduate) | Penang, Malaysia | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Penang-Malaysia/Electrical-Engineer--Fresh-Graduate-_R71176) | Nov 26 |
@@ -813,12 +764,12 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Synopsys** | Graduate Electronic Engineer | Moreira, Portugal | [Apply](https://synopsys.avature.net/careers/JobDetail/SOC-Engineering-Sr-Engineer/19672) | Nov 5 |
 | **Ericsson** | New Grad-Power Amplifier Developer-CD | Chengdu, China | [Apply](https://jobs.ericsson.com/careers/job/563121777143063) | Oct 28 |
 | **BEUMER Group** | Global Graduate Automation Engineer | North West Leicestershire, United Kingdom | [Apply](https://jobs.smartrecruiters.com/BEUMERGroup1/744000154976400) | Oct 12 |
-| **Ericsson** | New Grad-Board Power Design-BJ | Dongcheng District, China | [Apply](https://jobs.ericsson.com/careers/job/563121777172791) | Sep 3 |
 
 ## Civil Engineering & Architecture
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
+| **GHD** | Graduate Civil Engineer | Leeds · Newcastle upon Tyne · Greater London, United Kingdom | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28952) | Dec 3 |
 | **AtkinsRéalis** | New Graduate, Civil Engineering (2027) | Ottawa, Canada | [Apply](https://slihrms.wd3.myworkdayjobs.com/Careers/job/CANSHalifax1660-Hollis-Street-Suite-301/New-Graduate--Civil-Division_R-162351) | Nov 23 |
 
 ## How this list works
